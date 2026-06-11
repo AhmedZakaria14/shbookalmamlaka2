@@ -97,11 +97,17 @@ export default function Footer() {
           <p className="font-cairo text-sand-alt/70 text-sm">نلتزم بأعلى معايير الجودة والأمان في جميع مشاريعنا</p>
         </div>
 
-        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sand-alt/40 text-sm font-cairo flex items-center gap-1">
-            © {new Date().getFullYear()} شبوك المملكة. جميع الحقوق محفوظة.
-          </p>
-          <p className="text-sand-alt/40 text-sm font-cairo tracking-wider" dir="ltr">
+        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+          <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4 order-2 md:order-1">
+            <p className="text-sand-alt/40 text-sm font-cairo">
+              © {new Date().getFullYear()} شبوك المملكة. جميع الحقوق محفوظة.
+            </p>
+            <div className="w-1 h-1 rounded-full bg-white/10 hidden md:block"></div>
+            <p className="text-sand-alt/40 text-[10px] md:text-sm font-cairo" dir="rtl">
+              تم تصميم وتطوير الموقع بواسطة <a href="https://nasharhub.com" target="_blank" rel="noopener noreferrer" className="text-gold-base/60 hover:text-gold-base hover:underline transition-all">NasharHub.com</a>
+            </p>
+          </div>
+          <p className="text-sand-alt/40 text-sm font-cairo tracking-wider order-1 md:order-2" dir="ltr">
             shbookalmamlaka.com
           </p>
         </div>
