@@ -21,6 +21,7 @@ export default function ContactLayout({
   return (
     <>
       <script
+        key="breadcrumb-contact"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({

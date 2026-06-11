@@ -120,6 +120,7 @@ export default function ServicesPage() {
   return (
     <div className="pt-8 bg-sand-light">
       <script
+        key="breadcrumb-services"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -163,6 +164,7 @@ export default function ServicesPage() {
           {services.map((service, idx) => (
             <div key={idx} className={`flex flex-col ${idx % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-16`}>
               <script
+                key={`service-schema-${idx}`}
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{
                   __html: JSON.stringify({

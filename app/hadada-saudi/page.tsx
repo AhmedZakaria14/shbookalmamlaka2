@@ -21,6 +21,7 @@ export default function HadadaPage() {
   return (
     <div className="bg-sand-light min-h-screen">
       <script
+        key="breadcrumb-hadada"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -44,6 +45,7 @@ export default function HadadaPage() {
         }}
       />
       <script
+        key="service-hadada"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({

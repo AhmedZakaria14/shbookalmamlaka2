@@ -160,7 +160,7 @@ export default function Home() {
                 </div>
             </div>
             <div className="relative aspect-video rounded-[2.5rem] overflow-hidden group shadow-lg" id="gallery-item-2">
-                <Image src="https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-13.jpg" alt="مشروع مظلات مواقف سيارات" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
+                <Image src="https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-13.jpg" alt="تنفيذ مظلات سيارات حديثة في السعودية" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
                 <div className="absolute inset-0 bg-gradient-to-t from-green-dark/80 to-transparent flex items-end p-8">
                     <h3 className="text-white font-tajawal font-black text-2xl" id="gallery-title-2">مظلات مواقف سيارات للهيئات التجارية - جدة</h3>
                 </div>
@@ -227,6 +227,7 @@ export default function Home() {
           </div>
         </div>
         <script
+          key="faq-home-schema"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({

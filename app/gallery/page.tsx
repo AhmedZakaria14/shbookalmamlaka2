@@ -26,6 +26,7 @@ export default function GalleryPage() {
   return (
     <div className="bg-sand-light min-h-screen">
       <script
+        key="breadcrumb-gallery"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({

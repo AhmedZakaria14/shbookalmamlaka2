@@ -17,10 +17,7 @@ const ibmPlex = IBM_Plex_Sans_Arabic({
 import { LOGO_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: {
-    default: 'متخصص شبوك ومظلات في السعودية | شبوك، مظلات، مستودعات',
-    template: '%s | شبوك المملكة'
-  },
+  title: 'متخصص شبوك ومظلات في السعودية | شبوك، مظلات، مستودعات',
   description: 'أفضل متخصص شبوك، مظلات، حدادة، وبناء مستودعات في جميع مناطق المملكة. تغطية 13 منطقة، وتصاميم هندسية دقيقة. اطلب عرض سعر الآن! 0554202751',
   keywords: ['شبوك المملكة', 'تركيب شبوك', 'توريد شبوك', 'شبوك مجلفنة', 'مظلات', 'مظلات سيارات', 'حدادة بوابات', 'بناء مستودعات', 'هناجر', 'مظلات وسواتر', 'الأعمال المعدنية', 'السعودية'],
   metadataBase: new URL('https://shbookalmamlaka.com'),
@@ -68,7 +65,7 @@ export const metadata: Metadata = {
 
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import WhatsAppButton from '@/components/WhatsAppButton';
+import FloatingContactButtons from '@/components/FloatingContactButtons';
 import TopBar from '@/components/TopBar';
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
@@ -79,10 +76,11 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
         <Navbar />
         <main>{children}</main>
         <Footer />
-        <WhatsAppButton />
+        <FloatingContactButtons />
         
         {/* LocalBusiness Schema representing the main entity covering 13 regions */}
         <script
+          key="ldjson-local-business"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
              __html: JSON.stringify({
@@ -132,6 +130,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
 
         {/* Global Breadcrumb Schema */}
         <script
+          key="ldjson-breadcrumb"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({

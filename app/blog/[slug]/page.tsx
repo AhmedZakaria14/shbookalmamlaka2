@@ -54,6 +54,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     <div className="bg-sand-light min-h-screen pb-20">
       {/* Breadcrumb Schema */}
       <script
+        key="breadcrumb-post"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -85,6 +86,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       
       {/* Article Schema */}
       <script
+        key="article-post"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -113,6 +115,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       {/* FAQ Schema if available */}
       {post.faq && post.faq.length > 0 && (
         <script
+          key="faq-post"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
              __html: JSON.stringify({
