@@ -17,9 +17,12 @@ const ibmPlex = IBM_Plex_Sans_Arabic({
 import { LOGO_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'مقاول شبوك في المملكة العربية السعودية | شبوك مظلات حدادة مستودعات',
-  description: 'مقاول شبوك في المملكة العربية السعودية متخصص في تركيب الشبوك والمظلات وأعمال الحدادة وبناء المستودعات في جميع مناطق المملكة. اتصل: 0554202751',
-  keywords: 'مقاول شبوك, شبوك المملكة, تركيب شبوك, شبوك الرياض, شبوك جدة, شبوك السعودية, مظلات سيارات, أعمال حدادة, مستودعات السعودية, شبوك حديدية, مقاول حدادة',
+  title: {
+    default: 'متخصص شبوك ومظلات في السعودية | شبوك، مظلات، مستودعات',
+    template: '%s | شبوك المملكة'
+  },
+  description: 'أفضل متخصص شبوك، مظلات، حدادة، وبناء مستودعات في جميع مناطق المملكة. تغطية 13 منطقة، وتصاميم هندسية دقيقة. اطلب عرض سعر الآن! 0554202751',
+  keywords: ['شبوك المملكة', 'تركيب شبوك', 'توريد شبوك', 'شبوك مجلفنة', 'مظلات', 'مظلات سيارات', 'حدادة بوابات', 'بناء مستودعات', 'هناجر', 'مظلات وسواتر', 'الأعمال المعدنية', 'السعودية'],
   metadataBase: new URL('https://shbookalmamlaka.com'),
   alternates: {
     canonical: '/',
@@ -28,25 +31,37 @@ export const metadata: Metadata = {
     icon: LOGO_URL,
     apple: LOGO_URL,
   },
-  robots: 'index, follow',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
-    title: 'مقاول شبوك في المملكة | شبوك المملكة',
-    description: 'تركيب شبوك ومظلات وحدادة ومستودعات في جميع مناطق المملكة العربية السعودية',
-    url: '/',
+    title: 'متخصص شبوك ومظلات في السعودية | تنفيذ احترافي وتغطية لـ 13 منطقة',
+    description: 'تركيب شبوك، مظلات، حدادة، ومستودعات بأعلى المعايير لكل مناطق المملكة. تواصل الآن للحصول على استشارة هندسية ومقايسة مجانية.',
+    url: 'https://shbookalmamlaka.com',
+    siteName: 'شبوك المملكة',
+    locale: 'ar_SA',
     type: 'website',
     images: [
       {
         url: LOGO_URL,
         width: 1200,
         height: 630,
-        alt: 'شبوك المملكة',
+        alt: 'شبوك المملكة لتنفيذ المظلات والمستودعات والحدادة',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'مقاول شبوك في المملكة | شبوك المملكة',
-    description: 'تركيب شبوك ومظلات وحدادة ومستودعات في جميع مناطق المملكة العربية السعودية',
+    title: 'متخصص شبوك ومظلات في السعودية | شبوك المملكة',
+    description: 'نفخر بتقديم خدمات تركيب الشبوك، المظلات، الحدادة وتجهيز المستودعات لجميع مشاريع الفلل والمزارع والمنشآت. احصل على تسعيرتك الآن.',
     images: [LOGO_URL],
   },
 };
@@ -59,51 +74,77 @@ import TopBar from '@/components/TopBar';
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="ar" dir="rtl" className={`${notoKufi.variable} ${ibmPlex.variable}`}>
-      <body className="font-sans antialiased text-charcoal bg-sand-light" suppressHydrationWarning>
+      <body className="font-sans antialiased text-charcoal bg-sand-light selection:bg-gold-base/30" suppressHydrationWarning>
         <TopBar />
         <Navbar />
         <main>{children}</main>
         <Footer />
         <WhatsAppButton />
         
+        {/* LocalBusiness Schema representing the main entity covering 13 regions */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "HomeAndConstructionBusiness",
               "name": "شبوك المملكة",
-              "alternateName": "مقاول شبوك في المملكة",
-              "description": "مقاول شبوك في المملكة العربية السعودية متخصص في تركيب الشبوك والمظلات وأعمال الحدادة وبناء المستودعات",
+              "alternateName": "شبوك المملكة في السعودية",
+              "description": "متخصص في توريد وتركيب الشبوك، المظلات، السواتر، أعمال الحدادة، وبناء المستودعات والهناجر وفق أعلى مقاييس الجودة السعودية.",
               "url": "https://shbookalmamlaka.com/",
               "telephone": "+966554202751",
               "priceRange": "$$",
-              "areaServed": {
-                "@type": "Country",
-                "name": "Saudi Arabia"
-              },
+              "image": LOGO_URL,
+              "areaServed": [
+                { "@type": "Country", "name": "Saudi Arabia" },
+                { "@type": "AdministrativeArea", "name": "Riyadh Region" },
+                { "@type": "AdministrativeArea", "name": "Makkah Region" },
+                { "@type": "AdministrativeArea", "name": "Eastern Province" },
+                { "@type": "AdministrativeArea", "name": "Al Madinah Region" },
+                { "@type": "AdministrativeArea", "name": "Al Qassim Region" },
+                { "@type": "AdministrativeArea", "name": "Hail Region" }
+              ],
               "address": {
                 "@type": "PostalAddress",
-                "addressCountry": "SA"
+                "addressCountry": "SA",
+                "addressRegion": "الرياض"
               },
               "hasOfferCatalog": {
                 "@type": "OfferCatalog",
-                "name": "خدمات شبوك المملكة",
+                "name": "أعمال الشبوك والمظلات والحدادة",
                 "itemListElement": [
-                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب شبوك حديدية", "description": "تركيب جميع أنواع الشبوك الحديدية والمجلفنة للمزارع والأراضي والمنشآت"}},
-                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب مظلات", "description": "مظلات سيارات وحدائق وملاعب ومداخل لجميع الاستخدامات"}},
-                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "أعمال حدادة", "description": "بوابات وأسوار ودرابزين وشبابيك أمنية وتشكيلات حديدية"}},
-                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "بناء مستودعات", "description": "بناء وتجهيز مستودعات تجارية وصناعية بمواصفات عالمية"}}
+                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب شبوك وتوريد شبوك", "description": "تنفيذ شبوك للمزارع والأراضي الفضاء والمنشآت لحمايتها"}},
+                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب مظلات وسواتر", "description": "تنفيذ مظلات سيارات وسواتر جدارية قماشية وحديدية"}},
+                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "أعمال حدادة احترافية", "description": "بوابات ليزر ودرابزين وشبابيك حماية بتصاميم حسب الطلب"}},
+                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "بناء وتجهيز مستودعات", "description": "بناء هناجر ومستودعات عازلة مطابقة لاشتراطات الدفاع المدني"}}
                 ]
               },
               "contactPoint": {
                 "@type": "ContactPoint",
                 "telephone": "+966554202751",
                 "contactType": "customer service",
-                "availableLanguage": "Arabic",
+                "availableLanguage": ["Arabic", "English"],
                 "contactOption": "TollFree"
-              },
-              "sameAs": []
+              }
+            })
+          }}
+        />
+
+        {/* Global Breadcrumb Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "الرئيسية",
+                  "item": "https://shbookalmamlaka.com/"
+                }
+              ]
             })
           }}
         />

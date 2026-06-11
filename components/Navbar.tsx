@@ -24,6 +24,7 @@ export default function Navbar() {
     { name: 'الرئيسية', href: '/' },
     { name: 'الخدمات', href: '/services' },
     { name: 'مشاريعنا', href: '/gallery' },
+    { name: 'المدونة', href: '/blog' },
     { name: 'لماذا نحن', href: '/about' },
     { name: 'اتصل بنا', href: '/contact' },
   ];
@@ -49,7 +50,7 @@ export default function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="font-tajawal font-black text-xl lg:text-2xl tracking-tight text-green-dark leading-none">شبوك <span className="text-gold-base">المملكة</span></span>
-              <span className="text-[#888] text-[8px] lg:text-[10px] font-tajawal font-bold tracking-wider uppercase mt-1">للمقاولات العامة</span>
+              <span className="text-[#888] text-[8px] lg:text-[10px] font-tajawal font-bold tracking-wider uppercase mt-1">شبوك - مظلات - سواتر - حدادة</span>
             </div>
           </Link>
 

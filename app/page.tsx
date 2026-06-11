@@ -27,7 +27,7 @@ export default function Home() {
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-sand-alt shadow-sm"
               >
                 <ShieldCheck className="w-4 h-4 text-gold-base" />
-                <span className="text-sm font-bold text-green-dark font-tajawal">الخيار الأول للمقاولات في المملكة</span>
+                <span className="text-sm font-bold text-green-dark font-tajawal">الخيار الأول لأعمال الشبوك والمظلات بالمملكة</span>
               </motion.div>
               
               <motion.div
@@ -54,8 +54,8 @@ export default function Home() {
               transition={{ duration: 0.7, delay: 0.1 }}
               className="font-tajawal text-[2.75rem] lg:text-6xl xl:text-[4.5rem] font-black tracking-tight text-green-dark leading-[1.15] mb-6"
             >
-              نصنع الحماية بـ<br/>
-              <span className="text-gold-base">أعلى معايير الجودة</span>
+              أفضل <span className="text-gold-base">متخصص شبوك المملكة</span> <br/>
+              لجميع أعمال المظلات والحدادة
             </motion.h1>
             
             <motion.p 
@@ -64,7 +64,7 @@ export default function Home() {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="text-lg lg:text-xl text-iron font-cairo font-medium mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
-              شركة متخصصة في تنفيذ مشاريع الشبوك، المظلات، الحدادة، والمستودعات. ندمج بين المتانة الهندسية والتنفيذ الاحترافي لنخدم كافة مناطق المملكة العربية السعودية.
+              نقدم لك خدمات متكاملة في تركيب وتوريد الشبوك المجلفنة، المظلات، السواتر، وتجهيز الهناجر والمستودعات في 13 منطقة بالمملكة بتصاميم هندسية دقيقة لتحمل أصعب الظروف المناخية.
             </motion.p>
             
             <motion.div 
@@ -153,16 +153,16 @@ export default function Home() {
             </Link>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="relative aspect-video rounded-[2.5rem] overflow-hidden group shadow-lg">
-                <Image src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1200&auto=format&fit=crop" alt="مشروع شبوك" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
+            <div className="relative aspect-video rounded-[2.5rem] overflow-hidden group shadow-lg" id="gallery-item-1">
+                <Image src="https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-1.jpg" alt="مشروع تركيب شبوك حماية أراضي زراعية" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
                 <div className="absolute inset-0 bg-gradient-to-t from-green-dark/80 to-transparent flex items-end p-8">
-                    <h3 className="text-white font-tajawal font-black text-2xl">تأمين مزارع كبرى - الرياض</h3>
+                    <h3 className="text-white font-tajawal font-black text-2xl" id="gallery-title-1">شبوك حماية أراضي زراعية - الرياض</h3>
                 </div>
             </div>
-            <div className="relative aspect-video rounded-[2.5rem] overflow-hidden group shadow-lg">
-                <Image src="https://images.unsplash.com/photo-1594904351111-a072f80b1a71?q=80&w=1200&auto=format&fit=crop" alt="مشروع مظلات" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
+            <div className="relative aspect-video rounded-[2.5rem] overflow-hidden group shadow-lg" id="gallery-item-2">
+                <Image src="https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-13.jpg" alt="مشروع مظلات مواقف سيارات" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
                 <div className="absolute inset-0 bg-gradient-to-t from-green-dark/80 to-transparent flex items-end p-8">
-                    <h3 className="text-white font-tajawal font-black text-2xl">مواقف تجارية - جدة</h3>
+                    <h3 className="text-white font-tajawal font-black text-2xl" id="gallery-title-2">مظلات مواقف سيارات للهيئات التجارية - جدة</h3>
                 </div>
             </div>
           </div>
@@ -202,6 +202,65 @@ export default function Home() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* SEO FAQ Section */}
+      <section className="py-24 bg-sand-light border-y border-sand-alt relative">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="text-center mb-16">
+             <h2 className="font-tajawal text-4xl lg:text-5xl font-black text-green-dark mb-4">الأسئلة الشائعة حول خدماتنا</h2>
+             <div className="h-1.5 w-24 bg-gold-base mx-auto rounded-full mb-6"></div>
+          </div>
+          <div className="space-y-6">
+            <div className="bg-white p-8 rounded-3xl shadow-sm border border-sand-alt">
+               <h3 className="font-tajawal text-xl font-bold text-green-dark mb-3">هل تقدمون خدمات توفر الشبوك المجلفنة لمزارع ومناطق ذات رطوبة عالية مثل جدة؟</h3>
+               <p className="text-iron font-cairo leading-relaxed">نعم بالتأكيد! بصفتنا أفضل مؤسسة شبوك بالمملكة، نوفر شبوك مجلفنة ذات طلاء مقاوم للصدأ والتي تناسب تماماً الأجواء ذات الرطوبة العالية في مدينة جدة أو المنطقة الشرقية. ولدينا أيضاً شبوك زراعية وحماية عقارية تناسب الطبيعة الجافة في مناطق مثل الرياض والقصيم.</p>
+            </div>
+            <div className="bg-white p-8 rounded-3xl shadow-sm border border-sand-alt">
+               <h3 className="font-tajawal text-xl font-bold text-green-dark mb-3">ما هي أنواع المظلات وسواتر الحماية المتوفرة لديكم؟</h3>
+               <p className="text-iron font-cairo leading-relaxed">نوفر تركيب مظلات سيارات قماش (PVC وبولي إيثيلين) ومظلات خشبية وحديدية. بالإضافة إلى تصميم السواتر الجدارية بمختلف السماكات والارتفاعات (شرائح، مجدول، لكسان شفافة).</p>
+            </div>
+            <div className="bg-white p-8 rounded-3xl shadow-sm border border-sand-alt">
+               <h3 className="font-tajawal text-xl font-bold text-green-dark mb-3">هل بناء المستودعات مطابق لاشتراطات الدفاع المدني؟</h3>
+               <p className="text-iron font-cairo leading-relaxed">بكل تأكيد، نهتم بمتطلبات السلامة بشكل أولي. نقوم بتنفيذ مشاريع الهناجر والمستودعات بعوازل حرارية ومائية وبأبعاد حديدية مطابقة بالكامل لاشتراطات الدفاع المدني في جميع مناطق المملكة.</p>
+            </div>
+          </div>
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "هل تقدمون خدمات توفر الشبوك المجلفنة لمزارع ومناطق ذات رطوبة عالية مثل جدة؟",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "نعم بالتأكيد! بصفتنا أفضل مؤسسة شبوك بالمملكة، نوفر شبوك مجلفنة ذات طلاء مقاوم للصدأ والتي تناسب تماماً الأجواء ذات الرطوبة العالية في مدينة جدة أو المنطقة الشرقية. ولدينا أيضاً شبوك زراعية وحماية عقارية تناسب الطبيعة الجافة في مناطق مثل الرياض والقصيم."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "ما هي أنواع المظلات وسواتر الحماية المتوفرة لديكم؟",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "نوفر تركيب مظلات سيارات قماش (PVC وبولي إيثيلين) ومظلات خشبية وحديدية. بالإضافة إلى تصميم السواتر الجدارية بمختلف السماكات والارتفاعات (شرائح، مجدول، لكسان شفافة)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "هل بناء المستودعات مطابق لاشتراطات الدفاع المدني؟",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "بكل تأكيد، نهتم بمتطلبات السلامة بشكل أولي. نقوم بتنفيذ مشاريع الهناجر والمستودعات بعوازل حرارية ومائية وبأبعاد حديدية مطابقة بالكامل لاشتراطات الدفاع المدني في جميع مناطق المملكة."
+                  }
+                }
+              ]
+            })
+          }}
+        />
       </section>
 
       <CTASection />

@@ -46,6 +46,8 @@ export default function Footer() {
               <li><Link href="/" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">الرئيسية</Link></li>
               <li><Link href="/services" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">خدماتنا</Link></li>
               <li><Link href="/gallery" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">مشاريعنا</Link></li>
+              <li><Link href="/hadada-saudi" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">ورشة أعمال الحدادة</Link></li>
+              <li><Link href="/blog" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">المدونة والمقالات</Link></li>
               <li><Link href="/about" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">من نحن</Link></li>
             </ul>
           </div>
@@ -56,10 +58,10 @@ export default function Footer() {
               حضورنا
             </h4>
             <ul className="space-y-4 font-cairo text-sand-alt/70">
-              <li>منطقة الرياض والوسطى</li>
-              <li>المنطقة الغربية ومكة المكرمة</li>
-              <li>المنطقة الشرقية والدمام</li>
-              <li>المناطق الشمالية والجنوبية</li>
+              <li><Link href="/shbook-riyadh" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">شبوك الرياض والوسطى</Link></li>
+              <li><span className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all">شبوك وتظليل بجدة ومكة</span></li>
+              <li><span className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all">مظلات وسواتر الشرقية والدمام</span></li>
+              <li><span className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all">خدماتنا في كافة مناطق المملكة</span></li>
             </ul>
           </div>
 
@@ -97,7 +99,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sand-alt/40 text-sm font-cairo flex items-center gap-1">
-            © {new Date().getFullYear()} شبوك المملكة للمقاولات العامة. جميع الحقوق محفوظة.
+            © {new Date().getFullYear()} شبوك المملكة. جميع الحقوق محفوظة.
           </p>
           <p className="text-sand-alt/40 text-sm font-cairo tracking-wider" dir="ltr">
             shbookalmamlaka.com

@@ -7,7 +7,8 @@ import { motion, AnimatePresence } from 'motion/react';
 const images = [
   "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781179083/%D8%B4%D8%A8%D9%88%D9%83_mlvsmm.png",
   "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781180995/%D9%85%D8%B8%D9%84%D8%A7%D8%AA_wyqdg3.png",
-  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781181600/%D9%87%D9%86%D8%A7%D8%AC%D8%B1_%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9_rhwudu.png"
+  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781181600/%D9%87%D9%86%D8%A7%D8%AC%D8%B1_%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9_rhwudu.png",
+  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781183909/%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AA%D8%B1_hppzt5.png"
 ];
 
 export default function ImageStack() {
@@ -39,7 +40,7 @@ export default function ImageStack() {
           <div className="relative w-full h-full rounded-[2rem] rounded-tl-[6rem] rounded-br-[6rem] overflow-hidden shadow-2xl border-4 border-white">
             <Image
               src={images[index]}
-              alt="شبوك المملكة لخدمات المقاولات"
+              alt="شبوك المملكة لخدمات الشبوك والمظلات"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "شبوك المملكة",
+  "description": "متخصصون في أعمال الشبوك، المظلات، السواتر، الحدادة، وبناء المستودعات في السعودية",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

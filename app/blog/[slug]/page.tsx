@@ -1,0 +1,211 @@
+import { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { Calendar, User, ArrowRight, Tag } from 'lucide-react';
+import { blogPosts } from '@/lib/blog-data';
+import CTASection from '@/components/CTASection';
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const post = blogPosts.find((p) => p.slug === slug);
+  
+  if (!post) {
+    return {
+      title: 'مقال غير موجود',
+    };
+  }
+
+  return {
+    title: `${post.title} | مدونة شبوك المملكة`,
+    description: post.excerpt,
+    keywords: post.keywords,
+    alternates: {
+      canonical: `https://shbookalmamlaka.com/blog/${post.slug}`,
+    },
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      url: `https://shbookalmamlaka.com/blog/${post.slug}`,
+      type: 'article',
+      publishedTime: post.date,
+      authors: [post.author],
+      images: [
+        {
+          url: post.image,
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        }
+      ]
+    }
+  };
+}
+
+export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const post = blogPosts.find((post) => post.slug === slug);
+
+  if (!post) {
+    notFound();
+  }
+
+  return (
+    <div className="bg-sand-light min-h-screen pb-20">
+      {/* Breadcrumb Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "الرئيسية",
+                "item": "https://shbookalmamlaka.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "المدونة",
+                "item": "https://shbookalmamlaka.com/blog"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": post.title,
+                "item": `https://shbookalmamlaka.com/blog/${post.slug}`
+              }
+            ]
+          })
+        }}
+      />
+      
+      {/* Article Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": post.title,
+            "description": post.excerpt,
+            "image": post.image,
+            "datePublished": post.date,
+            "author": {
+              "@type": "Organization",
+              "name": post.author
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "شبوك المملكة",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://shbookalmamlaka.com/icon.png"
+              }
+            }
+          })
+        }}
+      />
+
+      {/* FAQ Schema if available */}
+      {post.faq && post.faq.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+             __html: JSON.stringify({
+               "@context": "https://schema.org",
+               "@type": "FAQPage",
+               "mainEntity": post.faq.map(item => ({
+                 "@type": "Question",
+                 "name": item.question,
+                 "acceptedAnswer": {
+                   "@type": "Answer",
+                   "text": item.answer
+                 }
+               }))
+             })
+          }}
+        />
+      )}
+
+      {/* Header section with Image */}
+      <div className="relative h-[60vh] md:h-[70vh] w-full">
+        <Image 
+          src={post.image} 
+          alt={post.title} 
+          fill 
+          className="object-cover" 
+          priority
+          referrerPolicy="no-referrer"
+        />
+        <div className="absolute inset-0 bg-green-dark/80 backdrop-blur-sm mix-blend-multiply"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-green-dark via-green-dark/60 to-transparent"></div>
+        
+        <div className="absolute bottom-0 left-0 right-0 z-10 p-8">
+          <div className="max-w-4xl mx-auto">
+            <Link href="/blog" className="inline-flex items-center gap-2 text-gold-base hover:text-gold-light transition-colors mb-6 font-tajawal font-bold text-sm">
+              <ArrowRight className="w-4 h-4" />
+              العودة للمدونة
+            </Link>
+            
+            <div className="flex flex-wrap items-center gap-4 text-sm font-cairo text-sand-light/80 mb-6">
+              <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full backdrop-blur-sm">
+                <Calendar className="w-4 h-4" />
+                <span>{new Date(post.date).toLocaleDateString('ar-SA')}</span>
+              </div>
+              <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full backdrop-blur-sm">
+                <User className="w-4 h-4" />
+                <span>{post.author}</span>
+              </div>
+            </div>
+
+            <h1 className="font-tajawal text-3xl md:text-5xl lg:text-6xl font-black text-white leading-tight mb-4">
+              {post.title}
+            </h1>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-4xl mx-auto px-4 mt-12 md:mt-16">
+        {/* Main Content using Prosemirror-like typography */}
+        <article 
+          className="prose prose-lg prose-headings:font-tajawal prose-headings:font-bold prose-headings:text-green-dark prose-a:text-gold-dark hover:prose-a:text-green-dark prose-p:font-cairo prose-p:text-iron prose-p:leading-relaxed prose-li:font-cairo prose-ul:font-cairo prose-strong:text-green-dark max-w-none bg-white p-8 md:p-12 rounded-[2.5rem] shadow-sm border border-sand-alt mb-16"
+          dangerouslySetInnerHTML={{ __html: post.content }}
+        />
+
+        {/* FAQs Section */}
+        {post.faq && post.faq.length > 0 && (
+          <div className="mb-16">
+            <h3 className="font-tajawal text-3xl font-black text-green-dark mb-8 text-center">الأسئلة الشائعة حول الخدمة</h3>
+            <div className="space-y-4">
+              {post.faq.map((item, idx) => (
+                <div key={idx} className="bg-white p-6 rounded-2xl border border-sand-alt shadow-sm">
+                  <h4 className="font-tajawal text-xl font-bold text-green-dark mb-3 flex items-start gap-2">
+                    <span className="text-gold-base text-2xl leading-none mt-1">•</span>
+                    {item.question}
+                  </h4>
+                  <p className="font-cairo text-iron leading-relaxed">{item.answer}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Keywords Tags */}
+        <div className="flex flex-wrap items-center gap-3 mb-16 pt-8 border-t border-sand-alt">
+          <Tag className="w-5 h-5 text-iron/50" />
+          {post.keywords.map((kw, idx) => (
+            <span key={idx} className="px-4 py-1.5 bg-sand-alt/50 text-green-dark font-cairo text-sm rounded-full">
+              {kw}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <CTASection />
+    </div>
+  );
+}
