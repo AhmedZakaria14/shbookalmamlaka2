@@ -61,6 +61,9 @@ export const metadata: Metadata = {
     description: 'نفخر بتقديم خدمات تركيب الشبوك، المظلات، الحدادة وتجهيز المستودعات لجميع مشاريع الفلل والمزارع والمنشآت. احصل على تسعيرتك الآن.',
     images: [LOGO_URL],
   },
+  other: {
+    'google-site-verification': 'jwLvYP9FBIuxCkILyIXaBgMBZSZxs_NQ7wQsKQIOnzw',
+  },
 };
 
 import Navbar from '@/components/Navbar';
