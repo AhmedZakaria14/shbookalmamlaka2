@@ -1,5 +1,6 @@
 import type {Metadata} from 'next';
 import { Noto_Kufi_Arabic, IBM_Plex_Sans_Arabic } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 
 const notoKufi = Noto_Kufi_Arabic({
@@ -75,6 +76,13 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="ar" dir="rtl" className={`${notoKufi.variable} ${ibmPlex.variable}`}>
       <body className="font-sans antialiased text-charcoal bg-sand-light selection:bg-gold-base/30" suppressHydrationWarning>
+        <Script id="gtm" strategy="afterInteractive" dangerouslySetInnerHTML={{
+          __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KFW2RK5F');`
+        }} />
         <TopBar />
         <Navbar />
         <main>{children}</main>
