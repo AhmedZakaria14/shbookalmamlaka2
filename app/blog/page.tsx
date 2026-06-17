@@ -88,7 +88,7 @@ export default function BlogIndexPage() {
                   <div className="flex items-center gap-4 text-xs font-cairo text-iron/70 mb-4">
                     <div className="flex items-center gap-1.5">
                       <Calendar className="w-4 h-4" />
-                      <span>{new Date(post.date).toLocaleDateString('ar-SA')}</span>
+                      <span>{new Date(post.date || '2026-06-01').toLocaleDateString('ar-SA')}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
                       <User className="w-4 h-4" />

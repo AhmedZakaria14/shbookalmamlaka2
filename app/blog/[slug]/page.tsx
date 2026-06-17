@@ -157,7 +157,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <div className="flex flex-wrap items-center gap-4 text-sm font-cairo text-sand-light/80 mb-6">
               <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full backdrop-blur-sm">
                 <Calendar className="w-4 h-4" />
-                <span>{new Date(post.date).toLocaleDateString('ar-SA')}</span>
+                <span>{new Date(post.date || '2026-06-01').toLocaleDateString('ar-SA')}</span>
               </div>
               <div className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-full backdrop-blur-sm">
                 <User className="w-4 h-4" />

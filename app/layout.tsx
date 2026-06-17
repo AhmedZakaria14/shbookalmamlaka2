@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     images: [LOGO_URL],
   },
   other: {
-    'google-site-verification': 'jwLvYP9FBIuxCkILyIXaBgMBZSZxs_NQ7wQsKQIOnzw',
+    'google-site-verification': ['jwLvYP9FBIuxCkILyIXaBgMBZSZxs_NQ7wQsKQIOnzw', 'qj1L2mp26x3dDJ1N-8BX_BWar9cx3eIoQLlWFMs6FQY'],
   },
 };
 

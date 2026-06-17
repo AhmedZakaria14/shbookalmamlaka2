@@ -4,7 +4,7 @@ export interface BlogPost {
   excerpt: string;
   content: string;
   type?: string;
-  date: string;
+  date?: string;
   author: string;
   image: string;
   keywords: string[];
