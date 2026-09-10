@@ -258,7 +258,7 @@ export const blogPosts: BlogPost[] = [
   "type": "مقاولات شبوك",
   "date": "2026-07-19T11:14:54.884Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/best-fencing-contractor-riyadh.webp",
   "keywords": [
     "مقاول شبوك الرياض",
     "تركيب شبوك",
@@ -284,7 +284,7 @@ export const blogPosts: BlogPost[] = [
   "type": "مصانع ومحلات",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/fence-factories-vs-stores-riyadh.webp",
   "keywords": [
     "مصنع شبوك الرياض",
     "محلات بيع الشبوك بالرياض",
@@ -307,7 +307,7 @@ export const blogPosts: BlogPost[] = [
   "type": "شبوك زراعية",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/farm-fencing-installation-guide.webp",
   "keywords": [
     "تركيب شبوك مزارع",
     "تركيب شبك مزارع",
@@ -329,7 +329,7 @@ export const blogPosts: BlogPost[] = [
   "type": "بيع وتوريد",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/agricultural-fences-for-sale-riyadh.webp",
   "keywords": [
     "شبوك زراعية للبيع",
     "شبوك زراعية الرياض",
@@ -351,7 +351,7 @@ export const blogPosts: BlogPost[] = [
   "type": "خدمات المقاولات",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/fencing-contractors-qassim-dammam.webp",
   "keywords": [
     "مقاول شبوك القصيم",
     "مقاول شبوك الدمام",
@@ -373,7 +373,7 @@ export const blogPosts: BlogPost[] = [
   "type": "شبوك زراعية",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/fences-and-palms-contractor-guide.webp",
   "keywords": [
     "مقاول شبوك ونخيل",
     "تركيب شبوك مزارع",
@@ -394,7 +394,7 @@ export const blogPosts: BlogPost[] = [
   "type": "تركيب شبوك",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/comprehensive-fencing-installation-services.webp",
   "keywords": [
     "تركيب شبوك",
     "مصنع شبوك",
@@ -415,7 +415,7 @@ export const blogPosts: BlogPost[] = [
   "type": "شبوك ومزارع",
   "date": "2026-07-19T11:14:54.885Z",
   "author": "فريق عمل شبوك المملكة",
-  "image": "/images/farm-fence.webp",
+  "image": "/images/blog/riyadh-farm-fences-shops.webp",
   "keywords": [
     "محلات بيع الشبوك في الرياض",
     "محلات بيع الشبوك بالرياض",
