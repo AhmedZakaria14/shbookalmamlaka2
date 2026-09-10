@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import Link from 'next/link';
 import { Phone, MapPin, Mail, ShieldCheck } from 'lucide-react';
 import { PHONE_NUMBER, EMAIL, ADDRESS, LOGO_URL, VISION_2030_LOGO_URL } from '@/lib/constants';
@@ -115,3 +115,4 @@ export default function Footer() {
     </footer>
   );
 }
+

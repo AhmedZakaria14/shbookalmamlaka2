@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import Link from 'next/link';
 import { 
   Phone, MapPin, Grid as GridIcon, ArrowLeft, Star, CheckCircle2, ShieldCheck, Map, ChevronLeft, Quote
@@ -268,3 +268,4 @@ export default function Home() {
     </div>
   );
 }
+

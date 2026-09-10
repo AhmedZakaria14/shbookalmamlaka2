@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { ChevronLeft, Grid as GridIcon, Layers, ShieldCheck, Warehouse } from 'lucide-react';
 import { WHATSAPP_LINK } from '@/lib/constants';
 
@@ -413,3 +413,4 @@ export default function DynamicGallery() {
     </>
   );
 }
+

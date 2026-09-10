@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { Shield, Factory, CheckCircle2, ChevronLeft, Hammer, Wrench } from 'lucide-react';
 import { WHATSAPP_LINK } from '@/lib/constants';
 import CTASection from '@/components/CTASection';
@@ -185,3 +185,4 @@ export default function HadadaPage() {
     </div>
   );
 }
+

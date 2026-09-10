@@ -22,8 +22,8 @@ const IMAGE_POOL = {
     'https://moqawlatshubok.com/wp-content/uploads/2025/09/سواتر-بلاستيك-الدمام-7.jpg'
   ],
   'حدادة': [
-    '/images/hadada_1.jpg',
-    '/images/hadada_2.jpg',
+    '/images/iron_gate.png',
+    '/images/iron_welding.png',
     '/images/iron_welding.png'
   ]
 };
@@ -224,3 +224,4 @@ export const blogPosts: BlogPost[] = ${JSON.stringify(blogs, null, 2)};
 
 fs.writeFileSync('lib/blog-data.ts', tsCode);
 console.log('Blog data generated successfully');
+

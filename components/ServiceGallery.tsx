@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { ChevronRight, ChevronLeft } from 'lucide-react';
 
 export default function ServiceGallery({ images, title }: { images: string[], title: string }) {
@@ -65,3 +65,4 @@ export default function ServiceGallery({ images, title }: { images: string[], ti
     </div>
   );
 }
+

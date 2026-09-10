@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Calendar, User, ArrowRight, Tag } from 'lucide-react';
@@ -212,3 +212,4 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     </div>
   );
 }
+

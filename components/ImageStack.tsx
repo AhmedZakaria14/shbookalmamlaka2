@@ -1,14 +1,14 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { motion, AnimatePresence } from 'motion/react';
 
 const images = [
-  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781179083/%D8%B4%D8%A8%D9%88%D9%83_mlvsmm.png",
-  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781180995/%D9%85%D8%B8%D9%84%D8%A7%D8%AA_wyqdg3.png",
-  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781181600/%D9%87%D9%86%D8%A7%D8%AC%D8%B1_%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9_rhwudu.png",
-  "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1781183909/%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AA%D8%B1_hppzt5.png"
+  "/images/fencing.webp",
+  "/images/car-shades.webp",
+  "/images/warehouse.webp",
+  "/images/privacy-screens.webp"
 ];
 
 export default function ImageStack() {
@@ -54,3 +54,4 @@ export default function ImageStack() {
     </div>
   );
 }
+

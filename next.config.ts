@@ -27,12 +27,6 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'res.cloudinary.com',
-        port: '',
-        pathname: '/**',
-      },
-      {
-        protocol: 'https',
         hostname: 'moqawlatshubok.com',
         port: '',
         pathname: '/**',
@@ -54,3 +48,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+

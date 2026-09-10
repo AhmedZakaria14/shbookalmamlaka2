@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { ShieldCheck, Map, Users, Star, Target, Zap } from 'lucide-react';
 import CTASection from '@/components/CTASection';
 
@@ -90,3 +90,4 @@ export default function AboutPage() {
     </div>
   );
 }
+

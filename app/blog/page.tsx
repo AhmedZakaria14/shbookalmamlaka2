@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { ArrowLeft, Calendar, User } from 'lucide-react';
 import { blogPosts } from '@/lib/blog-data';
 import CTASection from '@/components/CTASection';
@@ -116,3 +116,4 @@ export default function BlogIndexPage() {
     </div>
   );
 }
+

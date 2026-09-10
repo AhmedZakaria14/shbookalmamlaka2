@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import dynamic from 'next/dynamic';
-import Image from 'next/image';
+import Image from '@/components/SiteImage';
 import { ShieldCheck, Grid as GridIcon, Factory, Ruler, Building2, ChevronLeft } from 'lucide-react';
 import { WHATSAPP_LINK } from '@/lib/constants';
 import CTASection from '@/components/CTASection';
@@ -220,3 +220,4 @@ export default function ServicesPage() {
     </div>
   );
 }
+
