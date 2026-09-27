@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: 'متخصص شبوك ومظلات في السعودية | شبوك، مظلات، مستودعات',
   description: 'أفضل متخصص شبوك، مظلات، حدادة، وبناء مستودعات في جميع مناطق المملكة. تغطية 13 منطقة، وتصاميم هندسية دقيقة. اطلب عرض سعر الآن! 0554202751',
   keywords: ['شبوك المملكة', 'تركيب شبوك', 'توريد شبوك', 'شبوك مجلفنة', 'مظلات', 'مظلات سيارات', 'حدادة بوابات', 'بناء مستودعات', 'هناجر', 'مظلات وسواتر', 'الأعمال المعدنية', 'السعودية'],
-  metadataBase: new URL('https://shbookalmamlaka.com'),
+  metadataBase: new URL('https://www.shbookalmamlaka.com'),
   alternates: {
     canonical: '/',
   },
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'متخصص شبوك ومظلات في السعودية | تنفيذ احترافي وتغطية لـ 13 منطقة',
     description: 'تركيب شبوك، مظلات، حدادة، ومستودعات بأعلى المعايير لكل مناطق المملكة. تواصل الآن للحصول على استشارة هندسية ومقايسة مجانية.',
-    url: 'https://shbookalmamlaka.com',
+    url: 'https://www.shbookalmamlaka.com',
     siteName: 'شبوك المملكة',
     locale: 'ar_SA',
     type: 'website',
@@ -93,7 +93,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
               "name": "شبوك المملكة",
               "alternateName": "شبوك المملكة في السعودية",
               "description": "متخصص في توريد وتركيب الشبوك، المظلات، السواتر، أعمال الحدادة، وبناء المستودعات والهناجر وفق أعلى مقاييس الجودة السعودية.",
-              "url": "https://shbookalmamlaka.com/",
+              "url": "https://www.shbookalmamlaka.com/",
               "telephone": "+966554202751",
               "priceRange": "$$",
               "image": LOGO_URL,
@@ -118,36 +118,9 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
                   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب شبوك وتوريد شبوك", "description": "تنفيذ شبوك للمزارع والأراضي الفضاء والمنشآت لحمايتها"}},
                   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب مظلات وسواتر", "description": "تنفيذ مظلات سيارات وسواتر جدارية قماشية وحديدية"}},
                   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "أعمال حدادة احترافية", "description": "بوابات ليزر ودرابزين وشبابيك حماية بتصاميم حسب الطلب"}},
-                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "بناء وتجهيز مستودعات", "description": "بناء هناجر ومستودعات عازلة مطابقة لاشتراطات الدفاع المدني"}}
+                  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "بناء مستودعات وهناجر", "description": "تنفيذ وتجهيز مستودعات وهناجر حديدية بمقاسات وتصاميم مختلفة"}}
                 ]
-              },
-              "contactPoint": {
-                "@type": "ContactPoint",
-                "telephone": "+966554202751",
-                "contactType": "customer service",
-                "availableLanguage": ["Arabic", "English"],
-                "contactOption": "TollFree"
               }
-            })
-          }}
-        />
-
-        {/* Global Breadcrumb Schema */}
-        <script
-          key="ldjson-breadcrumb"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "الرئيسية",
-                  "item": "https://shbookalmamlaka.com/"
-                }
-              ]
             })
           }}
         />
