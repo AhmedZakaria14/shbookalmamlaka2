@@ -2,58 +2,25 @@ import { MetadataRoute } from 'next';
 import { blogPosts } from '@/lib/blog-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://shbookalmamlaka.com';
-  
+  const baseUrl = 'https://www.shbookalmamlaka.com';
+  const lastModified = new Date('2026-09-23T00:00:00+03:00');
+
   const staticPages: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/`,
-      lastModified: new Date(),
-        changeFrequency: 'weekly',
-        priority: 1,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: new Date(),
-        changeFrequency: 'monthly',
-        priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/gallery`,
-      lastModified: new Date(),
-        changeFrequency: 'monthly',
-        priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/shbook-riyadh`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/hadada-saudi`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/blog`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-        changeFrequency: 'yearly',
-        priority: 0.7,
-    },
+    { url: `${baseUrl}/`, lastModified, changeFrequency: 'weekly', priority: 1 },
+    { url: `${baseUrl}/services`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/gallery`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/blog`, lastModified, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/about`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/contact`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/hadada-saudi`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/shbook-riyadh`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
   ];
 
   const blogPages: MetadataRoute.Sitemap = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date || '2026-06-01'),
+    lastModified,
     changeFrequency: 'monthly',
-    priority: 0.7,
+    priority: 0.8,
   }));
 
   return [...staticPages, ...blogPages];
