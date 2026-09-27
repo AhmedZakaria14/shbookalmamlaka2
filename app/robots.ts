@@ -5,7 +5,9 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
+      disallow: ['/api/', '/admin/', '/dashboard/'],
     },
-    sitemap: 'https://shbookalmamlaka.com/sitemap.xml',
+    sitemap: 'https://www.shbookalmamlaka.com/sitemap.xml',
+    host: 'www.shbookalmamlaka.com',
   };
 }
