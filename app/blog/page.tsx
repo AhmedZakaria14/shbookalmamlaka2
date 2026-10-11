@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   title: 'المدونة | نصائح دليلك لتركيب الشبوك والمظلات والمستودعات',
   description: 'اقرأ مقالاتنا المتخصصة حول أعمال الحدادة، تركيب الشبوك الأمنية، المظلات، وبناء المستودعات في السعودية. نصائح هندسية وحلول مبتكرة.',
   alternates: {
-    canonical: 'https://shbookalmamlaka.com/blog',
+    canonical: 'https://www.shbookalmamlaka.com/blog',
   },
   openGraph: {
     title: 'مدونة شبوك المملكة | نصائح وإرشادات الأعمال المعدنية',
     description: 'مقالات متخصصة في أعمال الحدادة والشبوك والأعمال المعدنية في السعودية.',
-    url: 'https://shbookalmamlaka.com/blog',
+    url: 'https://www.shbookalmamlaka.com/blog',
   }
 };
 
@@ -39,7 +39,7 @@ export default function BlogIndexPage() {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "المدونة",
-                "item": "https://shbookalmamlaka.com/blog"
+                "item": "https://www.shbookalmamlaka.com/blog"
               }
             ]
           })

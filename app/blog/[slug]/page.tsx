@@ -17,16 +17,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   return {
-    title: `${post.title} | مدونة شبوك المملكة`,
+    title: `${post.seoTitle ?? post.title} | شبوك المملكة`,
     description: post.excerpt,
     keywords: post.keywords,
     alternates: {
-      canonical: `https://shbookalmamlaka.com/blog/${post.slug}`,
+      canonical: `https://www.shbookalmamlaka.com/blog/${post.slug}`,
     },
+    robots: { index: true, follow: true },
+    twitter: { card: 'summary_large_image', title: post.seoTitle ?? post.title, description: post.excerpt, images: [post.image] },
     openGraph: {
-      title: post.title,
+      title: post.seoTitle ?? post.title,
       description: post.excerpt,
-      url: `https://shbookalmamlaka.com/blog/${post.slug}`,
+      url: `https://www.shbookalmamlaka.com/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.date,
       authors: [post.author],
@@ -65,19 +67,19 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 "@type": "ListItem",
                 "position": 1,
                 "name": "الرئيسية",
-                "item": "https://shbookalmamlaka.com/"
+                "item": "https://www.shbookalmamlaka.com/"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "المدونة",
-                "item": "https://shbookalmamlaka.com/blog"
+                "item": "https://www.shbookalmamlaka.com/blog"
               },
               {
                 "@type": "ListItem",
                 "position": 3,
                 "name": post.title,
-                "item": `https://shbookalmamlaka.com/blog/${post.slug}`
+                "item": `https://www.shbookalmamlaka.com/blog/${post.slug}`
               }
             ]
           })
@@ -94,8 +96,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             "@type": "Article",
             "headline": post.title,
             "description": post.excerpt,
-            "image": post.image,
+            "image": `https://www.shbookalmamlaka.com${post.image}`,
+            "mainEntityOfPage": `https://www.shbookalmamlaka.com/blog/${post.slug}`,
             "datePublished": post.date,
+            "dateModified": post.date,
+            "keywords": post.keywords.join(", "),
             "author": {
               "@type": "Organization",
               "name": post.author
@@ -105,7 +110,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               "name": "شبوك المملكة",
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://shbookalmamlaka.com/icon.png"
+                "url": "https://www.shbookalmamlaka.com/images/logo.webp"
               }
             }
           })
@@ -182,7 +187,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {/* FAQs Section */}
         {post.faq && post.faq.length > 0 && (
           <div className="mb-16">
-            <h3 className="font-tajawal text-3xl font-black text-green-dark mb-8 text-center">الأسئلة الشائعة حول الخدمة</h3>
+            <h3 id="faq-section" className="font-tajawal text-3xl font-black text-green-dark mb-8 text-center scroll-mt-24">الأسئلة الشائعة حول الخدمة</h3>
             <div className="space-y-4">
               {post.faq.map((item, idx) => (
                 <div key={idx} className="bg-white p-6 rounded-2xl border border-sand-alt shadow-sm">

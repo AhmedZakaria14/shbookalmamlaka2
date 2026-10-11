@@ -1,7 +1,10 @@
+import { additionalBlogPosts } from './blog-additions';
+
 export interface BlogPost {
   slug: string;
   title: string;
   excerpt: string;
+  seoTitle?: string;
   content: string;
   type?: string;
   date?: string;
@@ -12,6 +15,7 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  ...additionalBlogPosts,
   {
     slug: "types-of-agricultural-fences-in-saudi-arabia",
     title: "أنواع الشبوك الزراعية في السعودية ومتى تختار كل نوع؟",
