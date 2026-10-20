@@ -14,7 +14,7 @@ export interface BlogPost {
   faq?: { question: string; answer: string }[];
 }
 
-export const blogPosts: BlogPost[] = [
+const rawBlogPosts: BlogPost[] = [
   ...additionalBlogPosts,
   {
     slug: "types-of-agricultural-fences-in-saudi-arabia",
@@ -435,3 +435,49 @@ export const blogPosts: BlogPost[] = [
 }
 ];
 
+
+const seoTitles: Record<string, string> = {
+  "east-riyadh-fencing-contractor": "مقاول شبوك شرق الرياض وتسوير المزارع",
+  "riyadh-fence-supply-install": "توريد وتركيب شبوك بالرياض: المواصفات والتنفيذ",
+  "dammam-fence-factory-supply": "مصنع شبوك بالدمام: التوريد والمواصفات",
+  "farm-fencing-cost-prices": "أسعار شبوك المزارع وعوامل حساب التكلفة",
+  "riyadh-sports-field-fencing": "تركيب شبوك ملاعب بالرياض: المواصفات والأمان",
+  "livestock-fence-install-contractor": "مقاول شبوك للمواشي: التخطيط والتركيب",
+  "sheep-enclosure-fencing": "شبوك حظائر الأغنام: الاختيار والتركيب",
+  "types-of-agricultural-fences-in-saudi-arabia": "أنواع الشبوك الزراعية في السعودية",
+  "installing-umbrellas-riyadh-quality-prices-types": "تركيب مظلات بالرياض: الأنواع والأسعار",
+  "best-fencing-contractor-riyadh": "مقاول شبوك بالرياض: معايير الاختيار",
+  "fence-factories-vs-stores-riyadh": "مصانع الشبوك ومحلات البيع بالرياض: مقارنة",
+  "farm-fencing-installation-guide": "دليل تركيب شبوك المزارع خطوة بخطوة",
+  "agricultural-fences-for-sale-riyadh": "شبوك زراعية للبيع بالرياض: المواصفات",
+  "fencing-contractors-qassim-dammam": "مقاول شبوك بالقصيم والدمام: التنفيذ",
+  "fences-and-palms-contractor-guide": "مقاول شبوك ونخيل: دليل تسوير المزارع",
+  "comprehensive-fencing-installation-services": "خدمات تركيب الشبوك من التوريد إلى التسليم",
+  "riyadh-farm-fences-shops": "محلات شبوك المزارع بالرياض: دليل الشراء"
+};
+
+function normalizeHeadings(content: string): string {
+  // The table of contents labels navigation; it is not an article section.
+  content = content.replace(/<h[23]([^>]*)>(جدول المحتويات:?)<\/h[23]>/g, '<p$1>$2</p>');
+  let previous = 1;
+  const stack: number[] = [];
+  return content.replace(/<(\/?)h([2-6])\b([^>]*)>/g, (tag, closing, rawLevel, attributes) => {
+    if (closing) return '</h' + (stack.pop() ?? rawLevel) + '>';
+    const level = Math.min(Number(rawLevel), previous + 1);
+    previous = level;
+    stack.push(level);
+    return '<h' + level + attributes + '>';
+  });
+}
+
+export const blogPosts: BlogPost[] = rawBlogPosts.map((post) => ({
+  ...post,
+  title: post.title.replace(/\s*\|\s*0554202751$/, '').length > 70
+    ? (seoTitles[post.slug] ?? post.title)
+    : post.title.replace(/\s*\|\s*0554202751$/, ''),
+  excerpt: post.slug === 'installing-umbrellas-riyadh-quality-prices-types'
+    ? 'دليل تركيب المظلات بالرياض: مقارنة الخامات والأنواع والأسعار، ومراجعة المقاسات والتثبيت والصيانة قبل اختيار مظلة السيارة أو الحديقة.'
+    : post.excerpt,
+  seoTitle: seoTitles[post.slug] ?? post.seoTitle ?? post.title,
+  content: normalizeHeadings(post.content),
+}));

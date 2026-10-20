@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   title: 'خدمات تركيب الشبوك والمظلات وبناء المستودعات في السعودية',
   description: 'اكتشف خدماتنا الشاملة في تركيب الشبوك وتوريدها، تنفيذ المظلات والسواتر، أعمال الحدادة، وبناء المستودعات. نوفر لك الجودة العالية بتغطية تشمل 13 منطقة.',
   alternates: {
-    canonical: 'https://shbookalmamlaka.com/services',
+    canonical: 'https://www.shbookalmamlaka.com/services',
   },
   openGraph: {
     title: 'خدمات تركيب الشبوك، المظلات والمستودعات',
     description: 'خبراء في توريد وتركيب الشبوك، المظلات، السواتر، الحدادة، المستودعات. تنفيذ أعمالنا بـ 13 منطقة بالمملكة.',
-    url: 'https://shbookalmamlaka.com/services',
+    url: 'https://www.shbookalmamlaka.com/services',
   }
 }
 
@@ -131,13 +131,13 @@ export default function ServicesPage() {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "الرئيسية",
-                "item": "https://shbookalmamlaka.com/"
+                "item": "https://www.shbookalmamlaka.com/"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "الخدمات",
-                "item": "https://shbookalmamlaka.com/services"
+                "item": "https://www.shbookalmamlaka.com/services"
               }
             ]
           })
@@ -162,7 +162,7 @@ export default function ServicesPage() {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-32">
           {services.map((service, idx) => (
-            <div key={idx} className={`flex flex-col ${idx % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-16`}>
+            <div id={idx === 0 ? "fencing" : `service-${idx}`} key={idx} className={`flex flex-col ${idx % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-16`}>
               <script
                 key={`service-schema-${idx}`}
                 type="application/ld+json"

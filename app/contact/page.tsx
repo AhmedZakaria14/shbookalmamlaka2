@@ -44,7 +44,7 @@ export default function ContactPage() {
             <div className="bg-white p-8 rounded-[2rem] shadow-sm border border-sand-alt">
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-12 h-12 bg-green-saudi text-white rounded-xl flex items-center justify-center font-tajawal font-black">١</div>
-                <h3 className="font-tajawal text-2xl font-black text-green-dark">اتصال مباشر</h3>
+                <h2 className="font-tajawal text-2xl font-black text-green-dark">اتصال مباشر</h2>
               </div>
               <a href={`tel:${PHONE_NUMBER}`} className="flex items-center gap-4 group">
                 <div className="w-12 h-12 bg-sand-alt rounded-full flex items-center justify-center group-hover:bg-green-saudi group-hover:text-white transition-all">
@@ -60,7 +60,7 @@ export default function ContactPage() {
             <div className="bg-white p-8 rounded-[2rem] shadow-sm border border-sand-alt">
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-12 h-12 bg-green-saudi text-white rounded-xl flex items-center justify-center font-tajawal font-black">٢</div>
-                <h3 className="font-tajawal text-2xl font-black text-green-dark">واتساب</h3>
+                <h2 className="font-tajawal text-2xl font-black text-green-dark">واتساب</h2>
               </div>
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                 <div className="w-12 h-12 bg-[#25D366]/10 text-[#25D366] rounded-full flex items-center justify-center group-hover:bg-[#25D366] group-hover:text-white transition-all">
@@ -76,7 +76,7 @@ export default function ContactPage() {
             <div className="bg-white p-8 rounded-[2rem] shadow-sm border border-sand-alt">
               <div className="flex items-center gap-4 mb-8">
                 <div className="w-12 h-12 bg-green-saudi text-white rounded-xl flex items-center justify-center font-tajawal font-black">٣</div>
-                <h3 className="font-tajawal text-2xl font-black text-green-dark">معلومات إضافية</h3>
+                <h2 className="font-tajawal text-2xl font-black text-green-dark">معلومات إضافية</h2>
               </div>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">

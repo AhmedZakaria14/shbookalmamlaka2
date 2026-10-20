@@ -6,6 +6,12 @@ import { Calendar, User, ArrowRight, Tag } from 'lucide-react';
 import { blogPosts } from '@/lib/blog-data';
 import CTASection from '@/components/CTASection';
 
+export function generateStaticParams() {
+  return blogPosts.map(({ slug }) => ({ slug }));
+}
+
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const post = blogPosts.find((p) => p.slug === slug);
@@ -187,14 +193,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {/* FAQs Section */}
         {post.faq && post.faq.length > 0 && (
           <div className="mb-16">
-            <h3 id="faq-section" className="font-tajawal text-3xl font-black text-green-dark mb-8 text-center scroll-mt-24">الأسئلة الشائعة حول الخدمة</h3>
+            <h2 id="faq-section" className="font-tajawal text-3xl font-black text-green-dark mb-8 text-center scroll-mt-24">أسئلة شائعة عن {post.seoTitle}</h2>
             <div className="space-y-4">
               {post.faq.map((item, idx) => (
                 <div key={idx} className="bg-white p-6 rounded-2xl border border-sand-alt shadow-sm">
-                  <h4 className="font-tajawal text-xl font-bold text-green-dark mb-3 flex items-start gap-2">
+                  <h3 className="font-tajawal text-xl font-bold text-green-dark mb-3 flex items-start gap-2">
                     <span className="text-gold-base text-2xl leading-none mt-1">•</span>
                     {item.question}
-                  </h4>
+                  </h3>
                   <p className="font-cairo text-iron leading-relaxed">{item.answer}</p>
                 </div>
               ))}

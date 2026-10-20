@@ -38,10 +38,10 @@ export default function Footer() {
           </div>
           
           <div>
-            <h4 className="font-tajawal font-bold text-white text-lg mb-6 flex items-center gap-2">
+            <h3 className="font-tajawal font-bold text-white text-lg mb-6 flex items-center gap-2">
               <div className="w-1.5 h-4 bg-gold-base rounded-full"></div>
               روابط سريعة
-            </h4>
+            </h3>
             <ul className="space-y-4 font-cairo text-sand-alt/70">
               <li><Link href="/" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">الرئيسية</Link></li>
               <li><Link href="/services" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">خدماتنا</Link></li>
@@ -53,12 +53,12 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-tajawal font-bold text-white text-lg mb-6 flex items-center gap-2">
+            <h3 className="font-tajawal font-bold text-white text-lg mb-6 flex items-center gap-2">
               <div className="w-1.5 h-4 bg-gold-base rounded-full"></div>
               حضورنا
-            </h4>
+            </h3>
             <ul className="space-y-4 font-cairo text-sand-alt/70">
-              <li><Link href="/shbook-riyadh" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">شبوك الرياض والوسطى</Link></li>
+              <li><Link href="/services#fencing" className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all underline-offset-4 hover:underline">شبوك الرياض والوسطى</Link></li>
               <li><span className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all">شبوك وتظليل بجدة ومكة</span></li>
               <li><span className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all">مظلات وسواتر الشرقية والدمام</span></li>
               <li><span className="hover:text-gold-base hover:-translate-x-1 inline-block transition-all">خدماتنا في كافة مناطق المملكة</span></li>
@@ -66,10 +66,10 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-tajawal font-bold text-white text-lg mb-6 flex items-center gap-2">
+            <h3 className="font-tajawal font-bold text-white text-lg mb-6 flex items-center gap-2">
               <div className="w-1.5 h-4 bg-gold-base rounded-full"></div>
               قنوات الاتصال
-            </h4>
+            </h3>
             <ul className="space-y-5 font-cairo text-sand-alt/70">
               <li className="flex items-center gap-3 bg-white/5 p-3 rounded-xl border border-white/5 hover:border-gold-base/30 transition-colors">
                 <Phone className="w-5 h-5 text-gold-base shrink-0" />

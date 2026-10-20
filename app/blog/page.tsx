@@ -33,7 +33,7 @@ export default function BlogIndexPage() {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "الرئيسية",
-                "item": "https://shbookalmamlaka.com/"
+                "item": "https://www.shbookalmamlaka.com/"
               },
               {
                 "@type": "ListItem",

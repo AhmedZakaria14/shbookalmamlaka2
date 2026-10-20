@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   title: 'أعمال حدادة في السعودية | تفصيل بوابات وشبابيك حماية',
   description: 'أفضل ورشة حدادة متخصصة في السعودية. تقديم أعمال الحدادة الفولاذية، تفصيل بوابات قص ليزر، تصميم درابزين، وتجهيز أسوار بكفاءة عالية وأسعار منافسة.',
   alternates: {
-    canonical: 'https://shbookalmamlaka.com/hadada-saudi',
+    canonical: 'https://www.shbookalmamlaka.com/hadada-saudi',
   },
   openGraph: {
     title: 'ورشة أعمال الحدادة المتكاملة في السعودية',
     description: 'نمتلك أحدث ورش الحدادة لتنفيذ المشاريع الكبرى والسكنية. حدادة أبواب، شبابيك، درابزين، ومظلات في جميع مناطق المملكة.',
-    url: 'https://shbookalmamlaka.com/hadada-saudi',
+    url: 'https://www.shbookalmamlaka.com/hadada-saudi',
   }
 };
 
@@ -32,13 +32,13 @@ export default function HadadaPage() {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "الرئيسية",
-                "item": "https://shbookalmamlaka.com/"
+                "item": "https://www.shbookalmamlaka.com/"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "أعمال حدادة",
-                "item": "https://shbookalmamlaka.com/hadada-saudi"
+                "item": "https://www.shbookalmamlaka.com/hadada-saudi"
               }
             ]
           })
@@ -103,7 +103,7 @@ export default function HadadaPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
               <div className="bg-white p-6 rounded-2xl border border-sand-alt shadow-sm">
                 <Shield className="w-10 h-10 text-gold-base mb-4" />
-                <h3 className="font-tajawal text-xl font-bold text-green-dark mb-2">صلابة ואمان</h3>
+                <h3 className="font-tajawal text-xl font-bold text-green-dark mb-2">صلابة وأمان</h3>
                 <p className="text-iron font-cairo text-sm">نستخدمحديد بسماكات مطابقة للمواصفات السعودية لتوفير بوابات وشبابيك منيعة للحماية.</p>
               </div>
               <div className="bg-white p-6 rounded-2xl border border-sand-alt shadow-sm">

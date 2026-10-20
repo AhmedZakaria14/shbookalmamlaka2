@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   title: 'معرض مشاريع الشبوك والمظلات المنفذة',
   description: 'تصفح سجل مشاريعنا المنفذة محلياً من تركيب الشبوك والمظلات والسواتر والمستودعات. أكثر من 50 نموذج لأعمالنا في الرياض، جدة، وكافة مناطق السعودية.',
   alternates: {
-    canonical: 'https://shbookalmamlaka.com/gallery',
+    canonical: 'https://www.shbookalmamlaka.com/gallery',
   },
   openGraph: {
     title: 'معرض مشاريع الشبوك والمظلات',
     description: 'مشاريع حقيقية منفذة من تركيب شبوك، سواتر، مظلات، وبناء مستودعات بمواصفات مطابقة.',
-    url: 'https://shbookalmamlaka.com/gallery',
+    url: 'https://www.shbookalmamlaka.com/gallery',
   }
 }
 
@@ -37,13 +37,13 @@ export default function GalleryPage() {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "الرئيسية",
-                "item": "https://shbookalmamlaka.com/"
+                "item": "https://www.shbookalmamlaka.com/"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "سجل مشاريعنا",
-                "item": "https://shbookalmamlaka.com/gallery"
+                "item": "https://www.shbookalmamlaka.com/gallery"
               }
             ]
           })

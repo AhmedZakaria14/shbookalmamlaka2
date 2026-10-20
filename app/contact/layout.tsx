@@ -4,12 +4,12 @@ export const metadata: Metadata = {
   title: 'تواصل معنا لطلب تسعيرة شبوك ومظلات',
   description: 'اتصل بنا الآن لطلب تسعيرة أو معاينة ميدانية مجانية لمشاريع الشبوك والمظلات والمستودعات في السعودية. متواجدون لخدمتك في جميع مناطق المملكة.',
   alternates: {
-    canonical: 'https://shbookalmamlaka.com/contact',
+    canonical: 'https://www.shbookalmamlaka.com/contact',
   },
   openGraph: {
     title: 'تواصل معنا - شبوك المملكة',
     description: 'نوفر لك استشارات هندسية سريعة وتسعيرة دقيقة. اتصل الآن.',
-    url: 'https://shbookalmamlaka.com/contact',
+    url: 'https://www.shbookalmamlaka.com/contact',
   }
 }
 
@@ -32,13 +32,13 @@ export default function ContactLayout({
                 "@type": "ListItem",
                 "position": 1,
                 "name": "الرئيسية",
-                "item": "https://shbookalmamlaka.com/"
+                "item": "https://www.shbookalmamlaka.com/"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "تواصل معنا",
-                "item": "https://shbookalmamlaka.com/contact"
+                "item": "https://www.shbookalmamlaka.com/contact"
               }
             ]
           })

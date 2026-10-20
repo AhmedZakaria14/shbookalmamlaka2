@@ -194,7 +194,7 @@ export default function Home() {
                     {review.name.charAt(0)}
                   </div>
                   <div>
-                    <h4 className="font-tajawal font-bold text-green-dark text-lg">{review.name}</h4>
+                    <h3 className="font-tajawal font-bold text-green-dark text-lg">{review.name}</h3>
                     <span className="text-xs font-bold text-gold-dark">{review.region}</span>
                   </div>
                 </div>

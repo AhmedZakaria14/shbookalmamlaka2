@@ -2,6 +2,14 @@ import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Keep title, canonical and robots inside the initial HTML head for every user agent.
+  htmlLimitedBots: /.*/,
+  async redirects() {
+    return [{ source: "/shbook-riyadh", destination: "/services", permanent: true }];
+  },
+  async headers() {
+    return [{ source: "/(.*)", headers: [{"key":"Content-Security-Policy","value":"default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.google.com https://maps.google.com; form-action 'self'; upgrade-insecure-requests"},{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},{"key":"X-Frame-Options","value":"SAMEORIGIN"}] }];
+  },
   eslint: {
     ignoreDuringBuilds: true,
   },

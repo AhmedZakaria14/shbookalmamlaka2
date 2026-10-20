@@ -1,3 +1,12 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "عن شبوك المملكة | خدمات التسوير والأعمال المعدنية",
+  description: "تعرف على شبوك المملكة لخدمات توريد وتركيب الشبوك والمظلات والسواتر وأعمال الحدادة والمستودعات، ونطاق خدمة المشاريع في مناطق السعودية.",
+  alternates: { canonical: "https://www.shbookalmamlaka.com/about" },
+  openGraph: { url: "https://www.shbookalmamlaka.com/about", title: "عن شبوك المملكة" },
+};
+
 import Image from '@/components/SiteImage';
 import { ShieldCheck, Map, Users, Star, Target, Zap } from 'lucide-react';
 import CTASection from '@/components/CTASection';
@@ -60,7 +69,7 @@ export default function AboutPage() {
                <div className="w-16 h-16 bg-green-saudi/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-green-saudi group-hover:scale-110 transition-all">
                  <val.icon className="w-8 h-8 text-green-saudi group-hover:text-white" />
                </div>
-               <h3 className="font-tajawal text-2xl font-black text-green-dark mb-6">{val.title}</h3>
+               <h2 className="font-tajawal text-2xl font-black text-green-dark mb-6">{val.title}</h2>
                <p className="font-cairo text-iron leading-loose">{val.text}</p>
              </div>
            ))}
