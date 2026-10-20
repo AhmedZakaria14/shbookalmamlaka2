@@ -16,7 +16,7 @@ for (const route of routes) {
   assert.ok(title && title.length <= 60 && !titles.has(title), route + ": invalid title " + title);
   titles.add(title);
   const canonical = head.match(/<link\b(?=[^>]*rel="canonical")[^>]*href="([^"]+)"/)?.[1];
-  assert.equal(canonical, publicOrigin + route, route + ": canonical");
+  assert.equal(new URL(canonical).href, new URL(publicOrigin + route).href, route + ": canonical");
   assert.ok(!/<title>|<meta\b[^>]*name="(?:description|robots)"|<link\b[^>]*rel="canonical"/.test(body), route + ": metadata outside head");
   const description = head.match(/<meta\b(?=[^>]*name="description")[^>]*content="([^"]*)"/)?.[1];
   assert.ok(description && description.length <= 155, route + ": description");

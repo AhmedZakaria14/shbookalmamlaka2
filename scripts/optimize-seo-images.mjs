@@ -1,5 +1,4 @@
 import sharp from "sharp";
-import { createHash } from "node:crypto";
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import path from "node:path";
 

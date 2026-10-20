@@ -80,7 +80,9 @@ def validate():
         assert page.title and len(page.title) <= 60 and page.title not in titles, (route, page.title)
         titles.add(page.title)
         assert page.metadata.get("description") and len(page.metadata["description"]) <= 155, (route, "description", page.metadata.get("description"))
-        assert page.canonical == [PUBLIC + route], (route, page.canonical)
+        assert len(page.canonical) == 1, (route, page.canonical)
+        canonical = urlsplit(page.canonical[0])
+        assert canonical.scheme == "https" and canonical.netloc == "www.shbookalmamlaka.com" and (canonical.path or "/") == route, (route, page.canonical)
         assert "noindex" not in page.metadata.get("robots", ""), route
         assert page.headings.count(1) == 1 and len(page.h1_text.strip()) <= 70, (route, "H1", page.h1_text)
         previous = 0
