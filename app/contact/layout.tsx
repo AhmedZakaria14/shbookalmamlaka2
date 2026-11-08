@@ -1,7 +1,8 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'تواصل معنا لطلب تسعيرة شبوك ومظلات',
+  title: `تواصل معنا لطلب تسعيرة شبوك ومظلات | ${PHONE_NUMBER}`,
   description: 'اتصل بنا الآن لطلب تسعيرة أو معاينة ميدانية مجانية لمشاريع الشبوك والمظلات والمستودعات في السعودية. متواجدون لخدمتك في جميع مناطق المملكة.',
   alternates: {
     canonical: 'https://www.shbookalmamlaka.com/contact',

@@ -1,3 +1,4 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from '@/components/SiteImage';
@@ -6,7 +7,7 @@ import { blogPosts } from '@/lib/blog-data';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'المدونة | نصائح دليلك لتركيب الشبوك والمظلات والمستودعات',
+  title: `مدونة شبوك المملكة | الشبوك والمظلات | ${PHONE_NUMBER}`,
   description: 'اقرأ مقالاتنا المتخصصة حول أعمال الحدادة، تركيب الشبوك الأمنية، المظلات، وبناء المستودعات في السعودية. نصائح هندسية وحلول مبتكرة.',
   alternates: {
     canonical: 'https://www.shbookalmamlaka.com/blog',

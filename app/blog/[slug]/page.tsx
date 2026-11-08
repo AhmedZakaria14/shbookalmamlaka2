@@ -1,3 +1,4 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import { Metadata } from 'next';
 import Image from '@/components/SiteImage';
 import Link from 'next/link';
@@ -22,17 +23,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  const title = `${post.seoTitle ?? post.title} | ${PHONE_NUMBER}`;
+
   return {
-    title: `${post.seoTitle ?? post.title} | شبوك المملكة`,
+    title,
     description: post.excerpt,
     keywords: post.keywords,
     alternates: {
       canonical: `https://www.shbookalmamlaka.com/blog/${post.slug}`,
     },
     robots: { index: true, follow: true },
-    twitter: { card: 'summary_large_image', title: post.seoTitle ?? post.title, description: post.excerpt, images: [post.image] },
+    twitter: { card: 'summary_large_image', title, description: post.excerpt, images: [post.image] },
     openGraph: {
-      title: post.seoTitle ?? post.title,
+      title,
       description: post.excerpt,
       url: `https://www.shbookalmamlaka.com/blog/${post.slug}`,
       type: 'article',

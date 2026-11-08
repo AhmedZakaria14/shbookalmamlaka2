@@ -15,11 +15,11 @@ const ibmPlex = IBM_Plex_Sans_Arabic({
   variable: '--font-cairo',
 });
 
-import { LOGO_URL } from '@/lib/constants';
+import { LOGO_URL, PHONE_NUMBER, PHONE_NUMBER_INTERNATIONAL } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'متخصص شبوك ومظلات في السعودية | شبوك، مظلات، مستودعات',
-  description: 'أفضل متخصص شبوك، مظلات، حدادة، وبناء مستودعات في جميع مناطق المملكة. تغطية 13 منطقة، وتصاميم هندسية دقيقة. اطلب عرض سعر الآن! 0554202751',
+  title: `متخصص شبوك ومظلات ومستودعات في السعودية | ${PHONE_NUMBER}`,
+  description: `تركيب شبوك ومظلات وأعمال حدادة وبناء مستودعات في جميع مناطق المملكة. اطلب عرض سعر على ${PHONE_NUMBER}.`,
   keywords: ['شبوك المملكة', 'تركيب شبوك', 'توريد شبوك', 'شبوك مجلفنة', 'مظلات', 'مظلات سيارات', 'حدادة بوابات', 'بناء مستودعات', 'هناجر', 'مظلات وسواتر', 'الأعمال المعدنية', 'السعودية'],
   metadataBase: new URL('https://www.shbookalmamlaka.com'),
   alternates: {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'متخصص شبوك ومظلات في السعودية | تنفيذ احترافي وتغطية لـ 13 منطقة',
+    title: `متخصص شبوك ومظلات في السعودية | ${PHONE_NUMBER}`,
     description: 'تركيب شبوك، مظلات، حدادة، ومستودعات بأعلى المعايير لكل مناطق المملكة. تواصل الآن للحصول على استشارة هندسية ومقايسة مجانية.',
     url: 'https://www.shbookalmamlaka.com',
     siteName: 'شبوك المملكة',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'متخصص شبوك ومظلات في السعودية | شبوك المملكة',
+    title: `متخصص شبوك ومظلات في السعودية | ${PHONE_NUMBER}`,
     description: 'نفخر بتقديم خدمات تركيب الشبوك، المظلات، الحدادة وتجهيز المستودعات لجميع مشاريع الفلل والمزارع والمنشآت. احصل على تسعيرتك الآن.',
     images: [LOGO_URL],
   },
@@ -94,7 +94,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
               "alternateName": "شبوك المملكة في السعودية",
               "description": "متخصص في توريد وتركيب الشبوك، المظلات، السواتر، أعمال الحدادة، وبناء المستودعات والهناجر وفق أعلى مقاييس الجودة السعودية.",
               "url": "https://www.shbookalmamlaka.com/",
-              "telephone": "+966554202751",
+              "telephone": PHONE_NUMBER_INTERNATIONAL,
               "priceRange": "$$",
               "image": LOGO_URL,
               "areaServed": [

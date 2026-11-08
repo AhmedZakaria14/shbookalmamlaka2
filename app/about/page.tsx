@@ -1,7 +1,8 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "عن شبوك المملكة | خدمات التسوير والأعمال المعدنية",
+  title: `عن شبوك المملكة | التسوير والأعمال المعدنية | ${PHONE_NUMBER}`,
   description: "تعرف على شبوك المملكة لخدمات توريد وتركيب الشبوك والمظلات والسواتر وأعمال الحدادة والمستودعات، ونطاق خدمة المشاريع في مناطق السعودية.",
   alternates: { canonical: "https://www.shbookalmamlaka.com/about" },
   openGraph: { url: "https://www.shbookalmamlaka.com/about", title: "عن شبوك المملكة" },
