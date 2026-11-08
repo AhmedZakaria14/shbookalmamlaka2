@@ -93,7 +93,7 @@ def validate():
             assert image.get("width") and image.get("height"), (route, "missing image size", image.get("src"))
         for header in ("Content-Security-Policy", "X-Content-Type-Options", "Referrer-Policy", "X-Frame-Options"):
             assert headers.get(header), (route, header)
-        assert "0554202751" in html, (route, "phone")
+        assert "0502232866" in html, (route, "phone")
         for link in page.links:
             parsed = urlsplit(link)
             if (not parsed.netloc and parsed.path.startswith("/")) or parsed.netloc == "www.shbookalmamlaka.com":

@@ -472,9 +472,9 @@ function normalizeHeadings(content: string): string {
 
 export const blogPosts: BlogPost[] = rawBlogPosts.map((post) => ({
   ...post,
-  title: post.title.replace(/\s*\|\s*0554202751$/, '').length > 70
+  title: post.title.replace(/\s*\|\s*0502232866$/, '').length > 70
     ? (seoTitles[post.slug] ?? post.title)
-    : post.title.replace(/\s*\|\s*0554202751$/, ''),
+    : post.title.replace(/\s*\|\s*0502232866$/, ''),
   excerpt: post.slug === 'installing-umbrellas-riyadh-quality-prices-types'
     ? 'دليل تركيب المظلات بالرياض: مقارنة الخامات والأنواع والأسعار، ومراجعة المقاسات والتثبيت والصيانة قبل اختيار مظلة السيارة أو الحديقة.'
     : post.excerpt,

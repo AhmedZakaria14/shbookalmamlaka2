@@ -1,3 +1,4 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import { Metadata } from 'next';
 import dynamic from 'next/dynamic';
 import Image from '@/components/SiteImage';
@@ -6,7 +7,7 @@ import { WHATSAPP_LINK } from '@/lib/constants';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'خدمات تركيب الشبوك والمظلات وبناء المستودعات في السعودية',
+  title: `خدمات تركيب الشبوك والمظلات والمستودعات | ${PHONE_NUMBER}`,
   description: 'اكتشف خدماتنا الشاملة في تركيب الشبوك وتوريدها، تنفيذ المظلات والسواتر، أعمال الحدادة، وبناء المستودعات. نوفر لك الجودة العالية بتغطية تشمل 13 منطقة.',
   alternates: {
     canonical: 'https://www.shbookalmamlaka.com/services',

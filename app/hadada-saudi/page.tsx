@@ -1,3 +1,4 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import { Metadata } from 'next';
 import Image from '@/components/SiteImage';
 import { Shield, Factory, CheckCircle2, ChevronLeft, Hammer, Wrench } from 'lucide-react';
@@ -5,7 +6,7 @@ import { WHATSAPP_LINK } from '@/lib/constants';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'أعمال حدادة في السعودية | تفصيل بوابات وشبابيك حماية',
+  title: `أعمال حدادة في السعودية | بوابات وشبابيك حماية | ${PHONE_NUMBER}`,
   description: 'أفضل ورشة حدادة متخصصة في السعودية. تقديم أعمال الحدادة الفولاذية، تفصيل بوابات قص ليزر، تصميم درابزين، وتجهيز أسوار بكفاءة عالية وأسعار منافسة.',
   alternates: {
     canonical: 'https://www.shbookalmamlaka.com/hadada-saudi',

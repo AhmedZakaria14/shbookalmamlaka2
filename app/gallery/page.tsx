@@ -1,3 +1,4 @@
+import { PHONE_NUMBER } from '@/lib/constants';
 import { Metadata } from 'next';
 import dynamic from 'next/dynamic';
 import { Camera } from 'lucide-react';
@@ -5,7 +6,7 @@ import CTASection from '@/components/CTASection';
 import GallerySkeleton from '@/components/GallerySkeleton';
 
 export const metadata: Metadata = {
-  title: 'معرض مشاريع الشبوك والمظلات المنفذة',
+  title: `معرض مشاريع الشبوك والمظلات المنفذة | ${PHONE_NUMBER}`,
   description: 'تصفح سجل مشاريعنا المنفذة محلياً من تركيب الشبوك والمظلات والسواتر والمستودعات. أكثر من 50 نموذج لأعمالنا في الرياض، جدة، وكافة مناطق السعودية.',
   alternates: {
     canonical: 'https://www.shbookalmamlaka.com/gallery',
