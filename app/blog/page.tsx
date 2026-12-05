@@ -48,7 +48,7 @@ export default function BlogIndexPage() {
       />
 
       {/* Header */}
-      <section className="bg-green-dark py-24 text-white relative overflow-hidden">
+      <section className="inner-page-hero bg-green-dark py-24 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="grid grid-cols-12 h-full">
             {[...Array(48)].map((_, i) => (

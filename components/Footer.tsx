@@ -5,10 +5,10 @@ import { PHONE_NUMBER, EMAIL, ADDRESS, LOGO_URL, VISION_2030_LOGO_URL } from '@/
 
 export default function Footer() {
   return (
-    <footer className="bg-green-superdark pt-16 pb-8 border-t border-gold-base/20">
+    <footer className="bg-green-superdark pt-12 pb-6 border-t-4 border-gold-base">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-4 gap-12 mb-12 text-right" dir="rtl">
-          <div className="md:col-span-1 border-r border-white/5 pr-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10 text-right" dir="rtl">
+          <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-6">
               <div className="relative w-12 h-12 overflow-hidden rounded-lg">
                 <Image 
@@ -22,7 +22,7 @@ export default function Footer() {
               </div>
               <span className="font-tajawal font-black text-2xl text-white tracking-wide">شبوك <span className="text-gold-base">المملكة</span></span>
             </div>
-            <p className="text-sand-alt/60 font-cairo text-sm leading-loose mb-8">
+            <p className="text-sand-alt/80 font-cairo text-sm leading-loose mb-8">
               شريكك الموثوق في المملكة العربية السعودية لكافة أعمال الشبوك والمظلات وبناء المستودعات بجودة تدوم طويلاً.
             </p>
             <div className="relative w-32 h-16 opacity-70 hover:opacity-100 transition-opacity">
