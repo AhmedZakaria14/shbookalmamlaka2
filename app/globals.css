@@ -2,15 +2,15 @@
 @import "tw-animate-css";
 
 @theme {
-  --color-gold-base: #C9A050;
-  --color-gold-dark: #A8813C;
-  --color-green-saudi: #005A2B;
-  --color-green-dark: #0A3A20;
-  --color-green-superdark: #051F11;
-  --color-sand-light: #FCFDFD;
-  --color-sand-alt: #F4F1EA;
-  --color-charcoal: #1C2224;
-  --color-iron: #4A5568;
+  --color-gold-base: #BF744C;
+  --color-gold-dark: #8A492D;
+  --color-green-saudi: #24556A;
+  --color-green-dark: #132A3B;
+  --color-green-superdark: #0B1C28;
+  --color-sand-light: #F6F8FA;
+  --color-sand-alt: #E4EBF0;
+  --color-charcoal: #182D3A;
+  --color-iron: #485C6A;
   
   --font-tajawal: var(--font-tajawal), sans-serif;
   --font-cairo: var(--font-cairo), sans-serif;
@@ -26,15 +26,45 @@ body {
   overflow-x: hidden;
 }
 
-/* Subtle Saudi/Islamic inspired geometric background */
+/* A steel-blue palette and a fine grid echo the site's metalwork. */
+.bg-pattern,
+.bg-pattern-dark {
+  background-image:
+    linear-gradient(rgb(114 156 178 / 12%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(114 156 178 / 12%) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
 .bg-pattern {
   background-color: var(--color-sand-light);
-  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2.5L22.5 11l2.5 2.5V16h20v2H25v2.5L22.5 23l-2.5-2.5zm-10-10L7.5 8 5 10.5 7.5 13l2.5-2.5zm20 20l-2.5-2.5L25 30.5l2.5 2.5 2.5-2.5z' fill='%23C9A050' fill-opacity='0.035' fill-rule='evenodd'/%3E%3C/svg%3E");
 }
 
 .bg-pattern-dark {
   background-color: var(--color-green-dark);
-  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2.5L22.5 11l2.5 2.5V16h20v2H25v2.5L22.5 23l-2.5-2.5zm-10-10L7.5 8 5 10.5 7.5 13l2.5-2.5zm20 20l-2.5-2.5L25 30.5l2.5 2.5 2.5-2.5z' fill='%23C9A050' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.home-hero {
+  background-color: var(--color-green-superdark);
+  background-image:
+    radial-gradient(ellipse at 20% 35%, rgb(36 85 106 / 64%), transparent 65%),
+    linear-gradient(rgb(114 156 178 / 12%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(114 156 178 / 12%) 1px, transparent 1px);
+  background-size: auto, 36px 36px, 36px 36px;
+}
+
+:where(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid #BF744C;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .pulse-button {
+    animation: none;
+  }
 }
 
 @keyframes pulse-ring {

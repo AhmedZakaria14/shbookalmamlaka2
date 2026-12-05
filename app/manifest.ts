@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: 'تركيب شبوك ومظلات وحدادة ومستودعات في جميع مناطق المملكة العربية السعودية',
     start_url: '/',
     display: 'standalone',
-    background_color: '#F9F6F0',
-    theme_color: '#006C35',
+    background_color: '#F6F8FA',
+    theme_color: '#132A3B',
     icons: [
       {
         src: LOGO_URL,

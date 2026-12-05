@@ -1,5 +1,5 @@
-export const PHONE_NUMBER = '0502232866';
-export const PHONE_NUMBER_INTERNATIONAL = '+966502232866';
+export const PHONE_NUMBER = '0555032052';
+export const PHONE_NUMBER_INTERNATIONAL = `+966${PHONE_NUMBER.slice(1)}`;
 export const WHATSAPP_LINK = `https://wa.me/${PHONE_NUMBER_INTERNATIONAL.slice(1)}`;
 export const EMAIL = 'info@shbookalmamlaka.com';
 export const ADDRESS = 'المملكة العربية السعودية - المنطقة الوسطى';

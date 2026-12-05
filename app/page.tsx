@@ -15,8 +15,8 @@ export default function Home() {
   return (
     <div className="font-cairo">
       {/* Modern Hero Section */}
-      <section className="relative pt-10 pb-20 lg:pt-20 lg:pb-28 bg-pattern overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center gap-16">
+      <section className="home-hero relative pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
           {/* Left Text */}
           <div className="flex-1 text-center lg:text-right">
             <div className="flex flex-col lg:flex-row items-center lg:items-end gap-6 mb-6">
@@ -24,10 +24,10 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-sand-alt shadow-sm"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20"
               >
                 <ShieldCheck className="w-4 h-4 text-gold-base" />
-                <span className="text-sm font-bold text-green-dark font-tajawal">الخيار الأول لأعمال الشبوك والمظلات بالمملكة</span>
+                <span className="text-sm font-bold text-white font-tajawal">الخيار الأول لأعمال الشبوك والمظلات بالمملكة</span>
               </motion.div>
               
               <motion.div
@@ -52,9 +52,9 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1 }}
-              className="font-tajawal text-[2.75rem] lg:text-6xl xl:text-[4.5rem] font-black tracking-tight text-green-dark leading-[1.15] mb-6"
+              className="font-tajawal text-[2.75rem] lg:text-6xl xl:text-[4.5rem] font-black tracking-tight text-white leading-[1.2] mb-6"
             >
-              أفضل <span className="text-gold-base">متخصص شبوك المملكة</span> <br/>
+              أفضل <span className="text-[#E6A782]">متخصص شبوك المملكة</span> <br/>
               لجميع أعمال المظلات والحدادة
             </motion.h1>
             
@@ -62,7 +62,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="text-lg lg:text-xl text-iron font-cairo font-medium mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
+              className="text-lg lg:text-xl text-slate-200 font-cairo font-medium mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
               نقدم لك خدمات متكاملة في تركيب وتوريد الشبوك المجلفنة، المظلات، السواتر، وتجهيز الهناجر والمستودعات في 13 منطقة بالمملكة بتصاميم هندسية دقيقة لتحمل أصعب الظروف المناخية.
             </motion.p>
@@ -73,11 +73,11 @@ export default function Home() {
               transition={{ duration: 0.7, delay: 0.3 }}
               className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start"
             >
-              <Link href="/contact" className="w-full sm:w-auto px-8 py-4 bg-green-saudi hover:bg-green-dark text-white font-tajawal font-bold text-lg flex items-center justify-center gap-3 rounded-full transition-all shadow-[0_8px_20px_0_rgba(0,108,53,0.3)] hover:-translate-y-0.5">
-                <ShieldCheck className="w-6 h-6 text-gold-base" />
+              <Link href="/contact" className="w-full sm:w-auto px-8 py-4 bg-[#E6A782] hover:bg-[#F4BD9B] text-green-superdark font-tajawal font-bold text-lg flex items-center justify-center gap-3 rounded-xl transition-all shadow-[0_8px_20px_0_rgba(0,108,53,0.3)] hover:-translate-y-0.5">
+                <ShieldCheck className="w-6 h-6 text-green-superdark" />
                 تحصيل عرض سعر
               </Link>
-              <Link href="/services" className="w-full sm:w-auto px-8 py-4 bg-white border border-sand-alt hover:border-gold-base text-charcoal hover:text-green-saudi font-tajawal font-bold text-lg flex items-center justify-center gap-3 rounded-full transition-all shadow-sm hover:shadow-md">
+              <Link href="/services" className="w-full sm:w-auto px-8 py-4 bg-white/10 border border-white/30 hover:bg-white/20 text-white font-tajawal font-bold text-lg flex items-center justify-center gap-3 rounded-full transition-all shadow-sm hover:shadow-md">
                 استشكف خدماتنا
                 <ArrowLeft className="w-5 h-5" />
               </Link>
@@ -91,9 +91,9 @@ export default function Home() {
             transition={{ duration: 0.9, delay: 0.1 }}
             className="flex-1 w-full relative"
           >
-            <div className="absolute -inset-4 bg-gradient-to-tr from-gold-base/20 to-green-saudi/5 rounded-[40px] flex items-center justify-center transform rotate-3"></div>
+            <div className="absolute inset-0 -translate-x-2 translate-y-2 rounded-[32px] border border-[#E6A782]/40 md:-translate-x-3 md:translate-y-3"></div>
             
-            <div className="relative w-full aspect-[4/5] lg:aspect-[4/4.5]">
+            <div className="relative w-full aspect-[4/3] lg:aspect-square">
               <ImageStack />
             </div>
           </motion.div>

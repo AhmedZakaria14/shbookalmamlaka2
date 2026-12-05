@@ -13,7 +13,7 @@ for (const route of routes) {
   const head = visible.match(/<head>([\s\S]*?)<\/head>/)?.[1] ?? "";
   const body = visible.slice(visible.indexOf("</head>") + 7);
   const title = head.match(/<title>([^<]+)<\/title>/)?.[1];
-  assert.ok(title && title.includes("0502232866") && title.length <= 60 && !titles.has(title), route + ": invalid title " + title);
+  assert.ok(title && title.includes("0555032052") && title.length <= 60 && !titles.has(title), route + ": invalid title " + title);
   titles.add(title);
   const canonical = head.match(/<link\b(?=[^>]*rel="canonical")[^>]*href="([^"]+)"/)?.[1];
   assert.equal(new URL(canonical).href, new URL(publicOrigin + route).href, route + ": canonical");
