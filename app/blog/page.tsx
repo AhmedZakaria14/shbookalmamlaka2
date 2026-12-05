@@ -97,7 +97,7 @@ export default function BlogIndexPage() {
                     </div>
                   </div>
                   <h2 className="font-tajawal text-2xl font-bold text-green-dark mb-4 group-hover:text-gold-dark transition-colors line-clamp-2 leading-snug">
-                    {post.title}
+                    {post.title}{' | '}<bdi dir="ltr" className="inline-block">{PHONE_NUMBER}</bdi>
                   </h2>
                   <p className="font-cairo text-iron line-clamp-3 mb-6 leading-relaxed">
                     {post.excerpt}

@@ -23,6 +23,12 @@ for (const route of routes) {
   const h1 = [...visible.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)];
   assert.equal(h1.length, 1, route + ": H1 count");
   assert.ok(h1[0][1].replace(/<[^>]+>/g, "").trim().length <= 70, route + ": long H1");
+  if (route.startsWith("/blog/")) {
+    assert.ok(h1[0][1].includes("0555032052"), route + ": phone missing from H1");
+    assert.ok(description.includes("0555032052"), route + ": phone missing from meta description");
+    const article = body.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? "";
+    assert.ok(article.includes('href="tel:0555032052"'), route + ": phone link missing from article");
+  }
   let previous = 0;
   for (const heading of visible.matchAll(/<h([1-6])\b/g)) {
     const level = Number(heading[1]);
