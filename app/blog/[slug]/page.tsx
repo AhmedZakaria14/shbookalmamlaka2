@@ -75,6 +75,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     : post.seoTitle ?? post.title;
   const headline = `${heading} | ${PHONE_NUMBER}`;
 
+  const termsForLinks = new Set(String(post.title).split(/[^\u0621-\u064A]+/).filter(word => word.length > 3));
+  const suggestedReading = blogPosts
+    .filter(item => item.slug !== post.slug)
+    .map(item => ({ item, score: String(item.title).split(/[^\u0621-\u064A]+/).filter(word => termsForLinks.has(word)).length }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 3);
+
   return (
     <div className="bg-sand-light min-h-screen pb-20">
       {/* Breadcrumb Schema */}
@@ -210,7 +217,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             للاستفسار أو طلب عرض سعر، اتصل بشبوك المملكة على{' '}
             <a href={`tel:${PHONE_NUMBER}`} dir="ltr" className="font-bold">{PHONE_NUMBER}</a>.
           </p>
-        </article>
+        {suggestedReading.length > 0 && (
+          <nav aria-label="مقالات إضافية" className="my-8 border-t pt-6">
+            <h2 className="mb-4 text-xl font-bold">اقرأ أيضًا</h2>
+            <ul className="space-y-3">{suggestedReading.map(({ item }) => (
+              <li key={item.slug}><Link className="underline underline-offset-4" href={'/blog/' + item.slug}>{item.title}</Link></li>
+            ))}</ul>
+          </nav>
+        )}
+      </article>
 
         {/* FAQs Section */}
         {post.faq && post.faq.length > 0 && (
