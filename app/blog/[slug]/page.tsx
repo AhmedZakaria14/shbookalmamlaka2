@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const excerpt = post.excerpt.length > excerptLimit
     ? `${post.excerpt.slice(0, excerptLimit).replace(/\s+\S*$/, '')}…`
     : post.excerpt;
-  const description = `${excerpt} ${contact}`;
+  const description = post.seoDescription ?? `${excerpt} ${contact}`;
 
   return {
     title,
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `https://www.shbookalmamlaka.com/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.date,
-      modifiedTime: articleUpdatedAt,
+      modifiedTime: post.updatedAt ?? articleUpdatedAt,
       authors: [post.author],
       images: [
         {
@@ -129,7 +129,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             "image": `https://www.shbookalmamlaka.com${post.image}`,
             "mainEntityOfPage": `https://www.shbookalmamlaka.com/blog/${post.slug}`,
             "datePublished": post.date,
-            "dateModified": articleUpdatedAt,
+            "dateModified": post.updatedAt ?? articleUpdatedAt,
             "keywords": post.keywords.join(", "),
             "author": {
               "@type": "Organization",

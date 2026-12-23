@@ -1,3 +1,4 @@
+import { decemberBlogPosts } from './blog-december';
 import { additionalBlogPosts } from './blog-additions';
 
 export interface BlogPost {
@@ -5,6 +6,8 @@ export interface BlogPost {
   title: string;
   excerpt: string;
   seoTitle?: string;
+  seoDescription?: string;
+  updatedAt?: string;
   content: string;
   type?: string;
   date?: string;
@@ -15,6 +18,7 @@ export interface BlogPost {
 }
 
 const rawBlogPosts: BlogPost[] = [
+  ...decemberBlogPosts,
   ...additionalBlogPosts,
   {
     slug: "types-of-agricultural-fences-in-saudi-arabia",

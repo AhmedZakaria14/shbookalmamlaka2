@@ -17,295 +17,12 @@ export default function DynamicGallery() {
   ] as const;
 
   const projects = [
-    // 1. تركيب الشبوك (9)
-    { 
-      title: 'شبوك حماية الأراضي زراعية كبرى', 
-      category: 'شبوك', 
-      location: 'الرياض', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-1.jpg' 
-    },
-    { 
-      title: 'تسوير الأراضي الفضاء وتأمين الحدود', 
-      category: 'شبوك', 
-      location: 'المدينة المنورة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-2.jpg' 
-    },
-    { 
-      title: 'شبوك تسوير مزارع نموذجية حديثة', 
-      category: 'شبوك', 
-      location: 'جدة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-3.jpg' 
-    },
-    { 
-      title: 'تركيب شبوك مجلفنة مقاومة لعوامل التعرية', 
-      category: 'شبوك', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-4.jpg' 
-    },
-    { 
-      title: 'شبوك حماية وحراسة منشآت حيوية', 
-      category: 'شبوك', 
-      location: 'القصيم', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-5.jpg' 
-    },
-    { 
-      title: 'تسوير مزارع نخيل بمواصفات عالية', 
-      category: 'شبوك', 
-      location: 'الأحساء', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-6.jpg' 
-    },
-    { 
-      title: 'شبوك تسوير عقارات وأبراج سكنية', 
-      category: 'شبوك', 
-      location: 'مكة المكرمة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-7.jpg' 
-    },
-    { 
-      title: 'شبوك حماية أمنية للملاعب والمرافق', 
-      category: 'شبوك', 
-      location: 'الجبيل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-8.jpg' 
-    },
-    { 
-      title: 'حماية طرق ومشاريع البنية التحتية', 
-      category: 'شبوك', 
-      location: 'حائل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-9.jpg' 
-    },
-
-    // 2. تركيب المظلات (9)
-    { 
-      title: 'مظلات مواقف سيارات للهيئات التجارية', 
-      category: 'مظلات', 
-      location: 'جدة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-13.jpg' 
-    },
-    { 
-      title: 'مظلات سيارات سكنية للفلل والقصور', 
-      category: 'مظلات', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-14.jpg' 
-    },
-    { 
-      title: 'مظلات بولي إثيلين عازل للحرارة', 
-      category: 'مظلات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-15.jpg' 
-    },
-    { 
-      title: 'تظليل ذكي لمواقف منشآت حكومية', 
-      category: 'مظلات', 
-      location: 'القطيف', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-16.jpg' 
-    },
-    { 
-      title: 'هياكل مظلات حديدية عالية المتانة', 
-      category: 'مظلات', 
-      location: 'الأحساء', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-17.jpg' 
-    },
-    { 
-      title: 'تصميم وتنفيذ مظلات هرمية وعصرية', 
-      category: 'مظلات', 
-      location: 'الظهران', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-18.jpg' 
-    },
-    { 
-      title: 'مظلات مواقف سيارات معلقة شينكو', 
-      category: 'مظلات', 
-      location: 'الجبيل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-19.jpg' 
-    },
-    { 
-      title: 'مظلات قماشية بي في سي فاخرة', 
-      category: 'مظلات', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-20.jpg' 
-    },
-    { 
-      title: 'تغطية ساحات ومداخل السيارات الكبرى', 
-      category: 'مظلات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-21.jpg' 
-    },
-
-    // 3. تركيب السواتر (11)
-    { 
-      title: 'سواتر حديد شرائح معاصرة لحماية الأسوار', 
-      category: 'سواتر', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية37.jpg' 
-    },
-    { 
-      title: 'سواتر قماش للخصوصية وحجب الرؤية للفلل', 
-      category: 'سواتر', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية38.jpg' 
-    },
-    { 
-      title: 'سواتر حديد مجدول لتوفير تهوية وحماية', 
-      category: 'سواتر', 
-      location: 'الجبيل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية39.jpg' 
-    },
-    { 
-      title: 'تركيبسواتر جدارية بارتفاعات مخصصة', 
-      category: 'سواتر', 
-      location: 'القطيف', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية40.jpg' 
-    },
-    { 
-      title: 'سواتر لكسان حديثة وشفافة ذات متانة عالية', 
-      category: 'سواتر', 
-      location: 'الظهران', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية41.jpg' 
-    },
-    { 
-      title: 'سواتر بلاستيك معالج مقاومة للشمس وعازلة', 
-      category: 'سواتر', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية42.jpg' 
-    },
-    { 
-      title: 'سواتر عريضة من الشرائح والمقاطع الفنية', 
-      category: 'سواتر', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية46.jpg' 
-    },
-    { 
-      title: 'حماية الأسوار الخارجية للقصور السكنية', 
-      category: 'سواتر', 
-      location: 'الأحساء', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية47.jpg' 
-    },
-    { 
-      title: 'تركيب سواتر آمنة ومقاومة للرياح النشطة', 
-      category: 'سواتر', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية57.jpg' 
-    },
-    { 
-      title: 'سواتر ومقاطع معدنية للأحواش بجمال متميز', 
-      category: 'سواتر', 
-      location: 'القطيف', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية58.jpg' 
-    },
-    { 
-      title: 'سواتر خشبية معالجة بتشطيب راقي وبراق', 
-      category: 'سواتر', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية60.jpg' 
-    },
-
-    // 4. بناء المستودعات والهناجر (18)
-    { 
-      title: 'هناجر حديدية صناعية عملاقة', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.jpeg' 
-    },
-    { 
-      title: 'مستودع متكامل وقواعد متينة ومقاومة للتربة', 
-      category: 'مستودعات', 
-      location: 'القصيم', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.jpg' 
-    },
-    { 
-      title: 'هناجر تخزين وحظائر بمقاييس عالية المتانة', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.png' 
-    },
-    { 
-      title: 'بناء مستودعات جمركية وتجارية واسعة', 
-      category: 'مستودعات', 
-      location: 'حائل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.webp' 
-    },
-    { 
-      title: 'تصميم هيكلي حديدي مقاوم لعوامل الرطوبة', 
-      category: 'مستودعات', 
-      location: 'الجبيل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.jpeg' 
-    },
-    { 
-      title: 'هناجر شركات ومجمعات تجارية كبرى', 
-      category: 'مستودعات', 
-      location: 'الرياض', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.jpg' 
-    },
-    { 
-      title: 'مشروع بناء هناجر شينكو معزولة تماماً', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.png' 
-    },
-    { 
-      title: 'تنفيذ مستودعات كبرى لشحن وتخزين البضائع', 
-      category: 'مستودعات', 
-      location: 'جدة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.webp' 
-    },
-    { 
-      title: 'بنية تحتية فولاذية لمستودعات الهناجر', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-3.jpg' 
-    },
-    { 
-      title: 'هناجر ومخازن لوجستية للشركات الصناعية', 
-      category: 'مستودعات', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-4.jpg' 
-    },
-    { 
-      title: 'تسوير وإنشاء مستودعات الأجهزة والمعدات', 
-      category: 'مستودعات', 
-      location: 'الجبيل', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-5.jpg' 
-    },
-    { 
-      title: 'أعمدة وهياكل حديد مقاوم لعوامل التعرية والضغط', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-6.jpg' 
-    },
-    { 
-      title: 'مشاريع هناجر معتمدة ومتوافقة مع الدفاع المدني', 
-      category: 'مستودعات', 
-      location: 'جدة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-7.jpg' 
-    },
-    { 
-      title: 'تنفيذ هناجر حديد صب لساحات المصانع', 
-      category: 'مستودعات', 
-      location: 'الخبر', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-8.jpg' 
-    },
-    { 
-      title: 'بناء سقف ومظلات هناجر عازلة ومقاومة للأحمال', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-9.jpg' 
-    },
-    { 
-      title: 'مستودع تبريد مجهز بأحدث اشتراطات السلامة', 
-      category: 'مستودعات', 
-      location: 'الرياض', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-10.jpg' 
-    },
-    { 
-      title: 'هناجر وقواعد فولاذية بأبعاد قياسية', 
-      category: 'مستودعات', 
-      location: 'الدمام', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-11.jpg' 
-    },
-    { 
-      title: 'مشروع مستودعات النقل والسلاسل اللوجستية', 
-      category: 'مستودعات', 
-      location: 'جدة', 
-      image: 'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-12.jpg' 
-    }
+    { title: 'شبوك تسوير الأراضي', category: 'شبوك', image: '/images/fencing.webp' },
+    { title: 'شبوك المزارع', category: 'شبوك', image: '/images/farm-fence.webp' },
+    { title: 'مظلات مواقف السيارات', category: 'مظلات', image: '/images/car-shades.webp' },
+    { title: 'تركيب هياكل المظلات', category: 'مظلات', image: '/images/shade-installation.webp' },
+    { title: 'سواتر الخصوصية', category: 'سواتر', image: '/images/privacy-screens.webp' },
+    { title: 'هناجر ومستودعات', category: 'مستودعات', image: '/images/warehouse.webp' },
   ];
 
   const filteredProjects = activeTab === 'الكل'
@@ -350,7 +67,7 @@ export default function DynamicGallery() {
             أعمال فئة ({categories.find(c => c.id === activeTab)?.label})
           </h2>
           <p className="text-iron font-cairo mt-2 text-md">
-            تم عرض {filteredProjects.length} مشروعاً موثقاً من أرض الواقع مباشرة
+            صور توضح أنواع الأعمال التي ننفذها
           </p>
         </div>
 
@@ -377,7 +94,6 @@ export default function DynamicGallery() {
                   <span className="px-4 py-1 bg-gold-base/10 text-gold-dark text-xs font-tajawal font-black rounded-full border border-gold-base/20">
                     {categories.find(c => c.id === item.category)?.label || item.category}
                   </span>
-                  <span className="text-iron text-sm font-cairo font-bold">{item.location}</span>
                 </div>
                 <h3 className="font-tajawal text-xl font-black text-green-dark group-hover:text-gold-base transition-colors duration-300 line-clamp-2 min-h-[3.5rem] leading-snug">
                   {item.title}
@@ -385,7 +101,7 @@ export default function DynamicGallery() {
               </div>
               <div className="absolute bottom-8 left-8 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                 <a 
-                  href={`${WHATSAPP_LINK}?text=${encodeURIComponent(`أرغب بالطلب والاستفسار عن مشروع مماثل لـ: ${item.title} في ${item.location}`)}`}
+                  href={`${WHATSAPP_LINK}?text=${encodeURIComponent(`أرغب بالطلب والاستفسار عن مشروع مماثل لـ: ${item.title}`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-white hover:bg-gold-base text-green-dark hover:text-white rounded-full flex items-center justify-center shadow-lg transition-all duration-300"

@@ -6,13 +6,14 @@ const nextConfig: NextConfig = {
   htmlLimitedBots: /.*/,
   async redirects() {
     return [
+      { source: "/:symbol([&$]|%26|%24)", destination: "/", statusCode: 301 },
       { source: "/shbook-riyadh", destination: "/services#fencing", permanent: true },
       { source: "/blog/best-car-parking-shades-riyadh", destination: "/blog/installing-umbrellas-riyadh-quality-prices-types", permanent: true },
       { source: "/blog/5-mistakes-building-warehouses-saudi", destination: "/services#service-4", permanent: true },
       { source: "/blog/modern-iron-works-laser-gates", destination: "/hadada-saudi", permanent: true },
       { source: "/blog/modern-wall-screens-ideas-2026", destination: "/services#service-2", permanent: true },
       { source: "/blog/barbed-wire-fences-prices-farms", destination: "/blog/types-of-agricultural-fences-in-saudi-arabia", permanent: true },
-      { source: "/blog/comprehensive-guide-umbrellas-screens", destination: "/blog/installing-umbrellas-riyadh-quality-prices-types", permanent: true },
+      { source: "/blog/comprehensive-guide-umbrellas-screens", destination: "/blog/installing-umbrellas-riyadh-quality-prices-types", statusCode: 301 },
       { source: "/blog/secrets-of-galvanized-fences-saudi", destination: "/blog/types-of-agricultural-fences-in-saudi-arabia", permanent: true },
     ];
   },
@@ -25,32 +26,11 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: false,
   },
-  // Allow access to remote image placeholder.
   images: {
     formats: ['image/avif', 'image/webp'],
-    minimumCacheTTL: 86400, // Cache optimized images on the server for 24 hours
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'picsum.photos',
-        port: '',
-        pathname: '/**', // This allows any path under the hostname
-      },
-      {
-        protocol: 'https',
-        hostname: 'images.unsplash.com',
-        port: '',
-        pathname: '/**', 
-      },
-      {
-        protocol: 'https',
-        hostname: 'moqawlatshubok.com',
-        port: '',
-        pathname: '/**',
-      },
-    ],
+    minimumCacheTTL: 86400,
   },
-  
+
   transpilePackages: ['motion'],
   webpack: (config, {dev}) => {
     // HMR is disabled in AI Studio via DISABLE_HMR env var.

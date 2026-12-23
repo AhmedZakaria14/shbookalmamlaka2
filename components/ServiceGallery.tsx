@@ -8,6 +8,7 @@ export default function ServiceGallery({ images, title }: { images: string[], ti
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
+    if (images.length < 2) return;
     const timer = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % images.length);
     }, 3000);
@@ -30,38 +31,42 @@ export default function ServiceGallery({ images, title }: { images: string[], ti
           referrerPolicy="no-referrer"
         />
       ))}
-      
-      {/* Navigation Buttons */}
-      <div className="absolute inset-0 flex items-center justify-between p-4 opacity-0 group-hover:opacity-100 transition-opacity">
-        <button 
-          onClick={() => setCurrentIndex((prev) => (prev - 1 + images.length) % images.length)}
-          className="w-10 h-10 bg-white/80 hover:bg-white text-green-dark rounded-full flex items-center justify-center backdrop-blur-sm transition-all"
-          aria-label="السابق"
-        >
-          <ChevronRight className="w-6 h-6" />
-        </button>
-        <button 
-          onClick={() => setCurrentIndex((prev) => (prev + 1) % images.length)}
-          className="w-10 h-10 bg-white/80 hover:bg-white text-green-dark rounded-full flex items-center justify-center backdrop-blur-sm transition-all"
-          aria-label="التالي"
-        >
-          <ChevronLeft className="w-6 h-6" />
-        </button>
-      </div>
-      
-      {/* Indicators */}
-      <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
-        {images.map((_, idx) => (
-          <button
-            key={idx}
-            onClick={() => setCurrentIndex(idx)}
-            className={`w-2.5 h-2.5 rounded-full transition-all ${
-              idx === currentIndex ? 'bg-gold-base w-6' : 'bg-white/60 hover:bg-white'
-            }`}
-            aria-label={`انتقل للصورة ${idx + 1}`}
-          />
-        ))}
-      </div>
+
+      {images.length > 1 && (
+        <>
+          {/* Navigation Buttons */}
+          <div className="absolute inset-0 flex items-center justify-between p-4 opacity-0 group-hover:opacity-100 transition-opacity">
+            <button
+              onClick={() => setCurrentIndex((prev) => (prev - 1 + images.length) % images.length)}
+              className="w-10 h-10 bg-white/80 hover:bg-white text-green-dark rounded-full flex items-center justify-center backdrop-blur-sm transition-all"
+              aria-label="السابق"
+            >
+              <ChevronRight className="w-6 h-6" />
+            </button>
+            <button
+              onClick={() => setCurrentIndex((prev) => (prev + 1) % images.length)}
+              className="w-10 h-10 bg-white/80 hover:bg-white text-green-dark rounded-full flex items-center justify-center backdrop-blur-sm transition-all"
+              aria-label="التالي"
+            >
+              <ChevronLeft className="w-6 h-6" />
+            </button>
+          </div>
+
+          {/* Indicators */}
+          <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
+            {images.map((_, idx) => (
+              <button
+                key={idx}
+                onClick={() => setCurrentIndex(idx)}
+                className={`w-2.5 h-2.5 rounded-full transition-all ${
+                  idx === currentIndex ? 'bg-gold-base w-6' : 'bg-white/60 hover:bg-white'
+                }`}
+                aria-label={`انتقل للصورة ${idx + 1}`}
+              />
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 }

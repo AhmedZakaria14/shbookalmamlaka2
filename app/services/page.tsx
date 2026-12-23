@@ -31,53 +31,21 @@ export default function ServicesPage() {
       title: 'تركيب الشبوك', 
       icon: GridIcon, 
       desc: 'نحن نعتبر الرواد في توريد وتركيب الشبوك الحديدية والمجلفنة وفق المواصفات القياسية والهندسية. نقوم بتنفيذ شبوك المزارع، شبوك الأراضي البيضاء، شبوك الملاعب، وشبوك المنشآت الصناعية. تتميز خدماتنا باستخدام شبوك مقاومة للصدأ وعوامل التعرية مع أعمدة متينة مثبتة بدقة.',
-      images: [
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-1.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-2.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-3.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-4.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-5.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-6.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-7.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-8.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-9.jpg'
-      ],
+      images: ['/images/fencing.webp', '/images/farm-fence.webp'],
       features: ['شبوك مجلفنة', 'مقاومة عالية للصدأ', 'تركيب سريع واحترافي', 'أسعار تنافسية']
     },
     { 
       title: 'تركيب المظلات', 
       icon: GridIcon, 
       desc: 'تصميم وتنفيذ كافة أنواع المظلات (مظلات سيارات، مظلات مواقف، مظلات مسابح، مظلات مدارس) باستخدام أفضل أنواع الأقمشة (PVC, PVDF) واللكسان. نوفر تصاميم عصرية تناسب الفلل والقصور والهيئات الحكومية مع ضمان الحماية التامة من الشمس والمطر.',
-      images: [
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-13.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-14.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-15.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-16.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-17.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-18.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-19.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-20.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-21.jpg'
-      ],
+      images: ['/images/car-shades.webp', '/images/shade-installation.webp'],
       features: ['تظليل 100%', 'أقمشة كورية وألمانية', 'هياكل حديدية قوية', 'تصاميم مبتكرة']
     },
     { 
       title: 'تركيب السواتر', 
       icon: ShieldCheck, 
       desc: 'تركيب جميع أنواع السواتر للحوش والأسوار والأسطح لتوفير الخصوصية التامة والحماية. نوفر سواتر حديد المجدول والشرائح، سواتر قماشية، وسواتر خشبية (بلاستيك)، بتصاميم عصرية وألوان تتناسب مع دهانات وديكورات الفلل.',
-      images: [
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية37.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية38.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية39.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية40.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية41.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية42.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية46.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية47.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية57.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية58.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/تركيب-سواتر-في-الشرقية60.jpg'
-      ],
+      images: ['/images/privacy-screens.webp'],
       features: ['خصوصية 100%', 'مقاومة للرياح الشديدة', 'ألوان متعددة', 'تصاميم عصرية']
     },
     { 
@@ -94,26 +62,7 @@ export default function ServicesPage() {
       title: 'بناء المستودعات والهناجر', 
       icon: Ruler, 
       desc: 'متخصصون في تصميم وإنشاء المستودعات والهناجر الكبرى للمصانع والمخازن. نقوم بكافة المراحل من الحفر والقواعد وتوريد الحديد والزنك وحتى التشطيب النهائي. نلتزم بكود البناء السعودي واشتراطات السلامة (الدفاع المدني).',
-      images: [
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.jpeg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.png',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-1.webp',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.jpeg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.png',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-2.webp',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-3.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-4.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-5.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-6.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-7.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-8.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-9.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-10.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-11.jpg',
-        'https://moqawlatshubok.com/wp-content/uploads/2025/09/هناجر-مستودعات-الدمام-12.jpg'
-      ],
+      images: ['/images/warehouse.webp'],
       features: ['مساحات شاسعة', 'عزل حراري متميز', 'مطابقة لاشتراطات الدفاع المدني', 'تجهيز متكامل']
     }
   ];

@@ -45,7 +45,7 @@ export default function AboutPage() {
             <div className="absolute -inset-10 bg-green-saudi/5 rounded-full blur-[100px]"></div>
             <div className="relative aspect-square max-w-md mx-auto">
                 <Image 
-                    src="https://images.unsplash.com/photo-1504313393581-812738e624c1?q=80&w=800&auto=format&fit=crop"
+                    src="/images/iron_welding.png"
                     alt="فريق شبوك المملكة"
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"

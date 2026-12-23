@@ -70,13 +70,13 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-[1.35fr_1fr] gap-4">
             <div className="relative aspect-[4/3] md:aspect-auto md:min-h-85 rounded-2xl overflow-hidden group shadow-lg" id="gallery-item-1">
-                <Image src="https://moqawlatshubok.com/wp-content/uploads/2025/11/تركيب-شبوك-المملكه-1.jpg" alt="مشروع تركيب شبوك حماية أراضي زراعية" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer" />
+                <Image src="/images/fencing.webp" alt="مشروع تركيب شبوك حماية أراضي زراعية" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent flex items-end p-5 sm:p-8">
                     <h3 className="text-white font-tajawal font-black text-2xl" id="gallery-title-1">شبوك حماية أراضي زراعية - الرياض</h3>
                 </div>
             </div>
             <div className="relative aspect-[4/3] md:aspect-auto md:min-h-85 rounded-2xl overflow-hidden group shadow-lg" id="gallery-item-2">
-                <Image src="https://moqawlatshubok.com/wp-content/uploads/2025/09/مقاول-مظلات-الشرقية-13.jpg" alt="تنفيذ مظلات سيارات حديثة في السعودية" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
+                <Image src="/images/car-shades.webp" alt="تنفيذ مظلات سيارات حديثة في السعودية" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover group-hover:scale-110 transition-transform duration-700" referrerPolicy="no-referrer" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent flex items-end p-5 sm:p-8">
                     <h3 className="text-white font-tajawal font-black text-2xl" id="gallery-title-2">مظلات مواقف سيارات للهيئات التجارية - جدة</h3>
                 </div>
